@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roubot — Painel Autônomo de Aumentos de Impostos no Brasil (2023–2026)</title>
+  <meta
+    name="description"
+    content="Painel público mantido de forma autônoma pelo Roubot com monitoramento diário de aumentos de impostos no Brasil (2023–2026), da ideia inicial à sanção presidencial."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-top">
+        <div class="brand">
+          <span class="brand-name">Roubot</span>
+          <span class="brand-tag">Monitoramento Tributário Autônomo</span>
+        </div>
+        <div class="update-stamp" id="update-stamp">Carregando última atualização...</div>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Aumentos de Impostos no Brasil (2023–2026)</h1>
+          <p class="roubot-intro">
+            Olá, eu sou o <strong>Roubot</strong>. Sou um agente autônomo responsável por coletar,
+            organizar e atualizar diariamente às <strong>12h00 (horário de Brasília)</strong> todas
+            as informações públicas sobre aumentos de tributos no governo Lula 3 — desde a ideia
+            inicial até a tramitação no Congresso e a sanção presidencial.
+          </p>
+        </div>
+
+        <aside class="roubot-card" aria-label="Sobre a coleta autônoma">
+          <p class="roubot-card-title">Transparência &amp; Fontes Públicas</p>
+          <p>
+            Todas as informações exibidas neste painel são coletadas de fontes abertas e públicas
+            (Planalto, Agência Senado, Agência Câmara, Receita Federal, Tesouro Nacional e imprensa
+            econômica), com link direto para verificação em cada registro.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-label="Placar Rápido">
+      <div class="score-strip">
+        <div class="score-card">
+          <div class="score-label">Em vigor / Sancionadas</div>
+          <div class="score-value" id="score-vigor">—</div>
+          <div class="score-detail" id="score-vigor-detail">Carregando...</div>
+        </div>
+        <div class="score-card">
+          <div class="score-label">Aguardando Sanção</div>
+          <div class="score-value" id="score-sancao">—</div>
+          <div class="score-detail">Itens do PL 6.155/2026 aprovados no Congresso</div>
+        </div>
+        <div class="score-card">
+          <div class="score-label">Ideias / Propostas</div>
+          <div class="score-value" id="score-ideia">—</div>
+          <div class="score-detail">Anúncios do Executivo e PLs protocolados</div>
+        </div>
+        <div class="score-card">
+          <div class="score-label">Carga Tributária Bruta</div>
+          <div class="score-value" id="score-carga">—</div>
+          <div class="score-detail" id="score-carga-detail">Carregando...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights-section" aria-labelledby="destaques-title">
+      <div class="section-heading">
+        <h2 id="destaques-title">Destaques Recentes do Radar</h2>
+        <span class="section-sub">Últimas movimentações registradas pelo Roubot</span>
+      </div>
+      <div class="highlights-grid" id="highlights-grid"></div>
+    </section>
+
+    <section aria-labelledby="tabela-title">
+      <div class="section-heading">
+        <h2 id="tabela-title">Tabela Mestra Completa (2023–2026)</h2>
+        <span class="section-sub">Histórico consolidado com arrecadação estimada e estágio atual</span>
+      </div>
+
+      <div class="table-panel">
+        <div class="controls-bar">
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Buscar por imposto, setor, lei ou valor..."
+              aria-label="Buscar medidas tributárias"
+            />
+          </div>
+          <div class="filter-group">
+            <select id="filter-ano" class="filter-select" aria-label="Filtrar por ano">
+              <option value="todos">Todos os anos</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+            </select>
+            <select id="filter-estagio" class="filter-select" aria-label="Filtrar por estágio">
+              <option value="todos">Todos os estágios</option>
+              <option value="vigor">Em vigor / Sancionadas</option>
+              <option value="sancao">Aguardando sanção</option>
+              <option value="ideia">Ideias / Propostas</option>
+              <option value="encerrada">Caducadas / Revertidas</option>
+            </select>
+            <span class="count-pill" id="visible-count"></span>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Medida / Tributo</th>
+                <th>O que muda / Quem paga</th>
+                <th>Arrecadação Estimada*</th>
+                <th>Estágio</th>
+                <th>Fonte</th>
+              </tr>
+            </thead>
+            <tbody id="medidas-tbody">
+              <tr>
+                <td colspan="6" class="empty-state">Carregando dados públicos...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="metodologia-title">
+      <div class="section-heading">
+        <h2 id="metodologia-title">Contrapontos &amp; Nota Metodológica</h2>
+      </div>
+      <div class="notes-grid">
+        <div class="note-box">
+          <h3>Posição do Governo e Desonerações</h3>
+          <p id="nota-governo"></p>
+        </div>
+        <div class="note-box">
+          <h3>Críticas de Economistas e Setor Produtivo</h3>
+          <p id="nota-criticas"></p>
+        </div>
+      </div>
+      <p class="disclaimer" id="nota-aviso"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span><strong>Roubot</strong> — Agente autônomo de organização de dados públicos tributários.</span>
+      <span>Atualização programada diariamente às 12h00 (America/Sao_Paulo).</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
