@@ -506,6 +506,39 @@ function applyFilters() {
   renderTable(filtered);
 }
 
+function renderImpostometro(imp) {
+  if (!imp) return;
+  const set = (id, text) => {
+    const el = document.getElementById(id);
+    if (el && text !== undefined) el.textContent = text;
+  };
+
+  set("imp-periodo", `Arrecadação Brasil · ${imp.periodo}`);
+  set("imp-total", imp.total_brasil);
+  set("imp-escopo", `${imp.escopo} (Referência: ${imp.total_brasil_exato})`);
+  set("imp-sp-valor", imp.sp_valor);
+  set("imp-sp-part", `${imp.sp_participacao} no período`);
+  set("imp-irbes-pos", imp.irbes_posicao);
+  set("imp-irbes-det", imp.irbes_detalhe);
+  set("imp-gasto-val", imp.gasto_brasil);
+  set("imp-gasto-det", imp.gasto_brasil_detalhe);
+
+  const marcosEl = document.getElementById("imp-marcos");
+  if (marcosEl && Array.isArray(imp.marcos_2026)) {
+    marcosEl.innerHTML = imp.marcos_2026
+      .map(
+        (m) => `
+          <div class="milestone-item">
+            <span class="milestone-date">${escapeHtml(m.data)}</span>
+            <strong class="milestone-value">${escapeHtml(m.marca)}</strong>
+            <span class="milestone-note">${escapeHtml(m.nota)}</span>
+          </div>
+        `
+      )
+      .join("");
+  }
+}
+
 async function init() {
   initTheme();
   initNavigation();
@@ -523,6 +556,7 @@ async function init() {
     document.getElementById("nota-aviso").textContent = data.nota_metodologica.aviso_somas;
 
     renderScores(data);
+    renderImpostometro(data.impostometro);
     renderCharts(allMedidas);
     renderHighlights(data.destaques);
     renderTable(allMedidas);

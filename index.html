@@ -87,6 +87,7 @@
   <nav class="sticky-nav" aria-label="Navegação rápida das seções">
     <div class="container sticky-nav-inner">
       <a href="#placar" class="nav-pill active" data-section="placar">Placar</a>
+      <a href="#impostometro" class="nav-pill" data-section="impostometro">Impostômetro</a>
       <a href="#graficos" class="nav-pill" data-section="graficos">Gráficos</a>
       <a href="#destaques" class="nav-pill" data-section="destaques">Destaques</a>
       <a href="#tabela" class="nav-pill" data-section="tabela">Tabela</a>
@@ -147,6 +148,64 @@
           <div class="score-label">Carga Tributária Bruta</div>
           <div class="score-value" id="score-carga">—</div>
           <div class="score-detail" id="score-carga-detail">Carregando...</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="impostometro" class="impostometro-section page-section" aria-labelledby="impostometro-title">
+      <div class="section-heading">
+        <h2 id="impostometro-title">Radar Impostômetro (ACSP / IBPT)</h2>
+        <a
+          class="source-link"
+          href="https://impostometro.com.br/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Acessar impostometro.com.br &rarr;
+        </a>
+      </div>
+
+      <div class="impostometro-panel">
+        <div class="impostometro-hero">
+          <div class="impostometro-counter-info">
+            <span class="score-label" id="imp-periodo">Arrecadação nas 3 esferas (União, Estados e Municípios)</span>
+            <div class="impostometro-big" id="imp-total">—</div>
+            <p class="impostometro-sub" id="imp-escopo">Carregando dados do Impostômetro...</p>
+          </div>
+          <div class="impostometro-widget-wrap">
+            <iframe
+              id="imp-widget-frame"
+              src="https://impostometro.com.br/widget/contador/"
+              title="Contador oficial em tempo real do Impostômetro (ACSP/IBPT)"
+              loading="lazy"
+              scrolling="no"
+              frameborder="0"
+            ></iframe>
+            <span class="impostometro-widget-caption">Painel oficial em tempo real · impostometro.com.br</span>
+          </div>
+        </div>
+
+        <div class="impostometro-metrics">
+          <div class="imp-card">
+            <span class="score-label">São Paulo (Maior Arrecadador)</span>
+            <div class="imp-card-value" id="imp-sp-valor">—</div>
+            <div class="imp-card-detail" id="imp-sp-part">—</div>
+          </div>
+          <div class="imp-card">
+            <span class="score-label">Ranking IRBES (Retorno Social)</span>
+            <div class="imp-card-value" id="imp-irbes-pos">—</div>
+            <div class="imp-card-detail" id="imp-irbes-det">—</div>
+          </div>
+          <div class="imp-card">
+            <span class="score-label">Gasto Brasil (Despesas 2026)</span>
+            <div class="imp-card-value" id="imp-gasto-val">—</div>
+            <div class="imp-card-detail" id="imp-gasto-det">—</div>
+          </div>
+        </div>
+
+        <div class="impostometro-milestones">
+          <span class="score-label">Evolução dos marcos no Impostômetro em 2026</span>
+          <div class="milestones-grid" id="imp-marcos"></div>
         </div>
       </div>
     </section>

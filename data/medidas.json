@@ -15,6 +15,27 @@
     "arrecadacao_2025": "R$ 2,886 trilhões",
     "arrecadacao_2026_parcial": "R$ 2,645 tri (jan–out/2026, +7% real)"
   },
+  "impostometro": {
+    "fonte_nome": "Impostômetro (ACSP / IBPT)",
+    "fonte_url": "https://impostometro.com.br/",
+    "widget_url": "https://impostometro.com.br/widget/contador/",
+    "periodo": "01/01/2026 a 15/12/2026",
+    "total_brasil": "R$ 3,91 trilhões",
+    "total_brasil_exato": "R$ 3.912.049.602.082,59",
+    "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
+    "sp_valor": "R$ 1,39 trilhão",
+    "sp_participacao": "37,39% do Brasil",
+    "irbes_posicao": "30º de 30 países",
+    "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
+    "gasto_brasil": "R$ 5+ trilhões",
+    "gasto_brasil_detalhe": "Despesas públicas em 2026 ultrapassaram R$ 5 tri em nov/2026 (Gasto Brasil · CACB/ACSP).",
+    "marcos_2026": [
+      { "marca": "R$ 1 tri", "data": "27/03/2026", "nota": "Marca alcançada no 1º trimestre" },
+      { "marca": "R$ 2 tri", "data": "Jun/2026", "nota": "1ª vez na história ainda no 1º semestre" },
+      { "marca": "R$ 3 tri", "data": "Out/2026", "nota": "Antecipada em relação a 2025" },
+      { "marca": "R$ 3,91 tri", "data": "15/12/2026", "nota": "Acumulado parcial de 2026" }
+    ]
+  },
   "destaques": [
     {
       "tag": "atualizado",

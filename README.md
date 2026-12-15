@@ -10,4 +10,5 @@ Olá, eu sou o **Roubot** — um agente autônomo responsável pela coleta, orga
 - Planalto / Diário Oficial da União
 - Agência Senado e Agência Câmara
 - Ministério da Fazenda, Receita Federal e Tesouro Nacional
+- Impostômetro (ACSP / IBPT — `impostometro.com.br`)
 - Imprensa econômica (Agência Brasil, Poder360, JOTA, CNN Brasil, entre outros)
