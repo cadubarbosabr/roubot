@@ -87,6 +87,7 @@
   <nav class="sticky-nav" aria-label="Navegação rápida das seções">
     <div class="container sticky-nav-inner">
       <a href="#placar" class="nav-pill active" data-section="placar">Placar</a>
+      <a href="#graficos" class="nav-pill" data-section="graficos">Gráficos</a>
       <a href="#destaques" class="nav-pill" data-section="destaques">Destaques</a>
       <a href="#tabela" class="nav-pill" data-section="tabela">Tabela</a>
       <a href="#metodologia" class="nav-pill" data-section="metodologia">Metodologia</a>
@@ -95,6 +96,37 @@
 
   <main class="container">
     <section id="placar" class="page-section" aria-label="Placar Rápido">
+      <div class="revenue-banner" aria-label="Somatório da arrecadação estimada">
+        <div class="revenue-banner-main">
+          <span class="score-label">Somatório da Arrecadação Estimada* (Ativas + Em Tramitação)</span>
+          <div class="revenue-total-row">
+            <span class="revenue-total-value" id="total-arrecadacao-valor">—</span>
+            <span class="revenue-total-range" id="total-arrecadacao-range"></span>
+          </div>
+          <p class="revenue-total-note" id="total-arrecadacao-note">
+            Soma das projeções públicas divulgadas (base conservadora, excluindo caducadas/revertidas e duplicidades de pacote).
+          </p>
+        </div>
+        <div class="revenue-breakdown" id="revenue-breakdown">
+          <div class="rev-chip rev-chip-vigor">
+            <span class="rev-chip-label">Em vigor</span>
+            <strong id="rev-vigor">—</strong>
+          </div>
+          <div class="rev-chip rev-chip-sancao">
+            <span class="rev-chip-label">Aguarda sanção</span>
+            <strong id="rev-sancao">—</strong>
+          </div>
+          <div class="rev-chip rev-chip-ideia">
+            <span class="rev-chip-label">Ideias / Propostas</span>
+            <strong id="rev-ideia">—</strong>
+          </div>
+          <div class="rev-chip rev-chip-encerrada">
+            <span class="rev-chip-label">Caducadas / Revertidas</span>
+            <strong id="rev-encerrada">—</strong>
+          </div>
+        </div>
+      </div>
+
       <div class="score-strip">
         <div class="score-card">
           <div class="score-label">Em vigor / Sancionadas</div>
@@ -116,6 +148,39 @@
           <div class="score-value" id="score-carga">—</div>
           <div class="score-detail" id="score-carga-detail">Carregando...</div>
         </div>
+      </div>
+    </section>
+
+    <section id="graficos" class="charts-section page-section" aria-labelledby="graficos-title">
+      <div class="section-heading">
+        <h2 id="graficos-title">Panorama Visual da Arrecadação</h2>
+        <span class="section-sub">Toque em um ano ou estágio nos gráficos para filtrar a tabela</span>
+      </div>
+
+      <div class="charts-grid">
+        <article class="chart-card">
+          <div class="chart-header">
+            <h3>Arrecadação Estimada por Ano</h3>
+            <span class="chart-hint">R$ bilhões (medidas ativas e em tramitação)</span>
+          </div>
+          <div class="bar-chart" id="chart-anos" role="img" aria-label="Gráfico de barras de arrecadação estimada por ano"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-header">
+            <h3>Distribuição por Estágio</h3>
+            <span class="chart-hint">Quantidade de medidas e impacto estimado</span>
+          </div>
+          <div class="donut-layout" id="chart-estagios"></div>
+        </article>
+
+        <article class="chart-card chart-card-wide">
+          <div class="chart-header">
+            <h3>Maiores Impactos Estimados (Top 8)</h3>
+            <span class="chart-hint">Base conservadora em R$ bilhões (ativas e em tramitação)</span>
+          </div>
+          <div class="hbar-chart" id="chart-top"></div>
+        </article>
       </div>
     </section>
 
