@@ -5,6 +5,7 @@ const ESTAGIO_META = {
   encerrada: { label: "Caducada / Revertida", cls: "badge-encerrada" },
 };
 
+const THEME_STORAGE_KEY = "roubot-theme";
 let allMedidas = [];
 
 function escapeHtml(str) {
@@ -13,6 +14,117 @@ function escapeHtml(str) {
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
+}
+
+/* Theme (Light / Dark) */
+function applyTheme(theme, persist) {
+  const isDark = theme === "dark";
+  document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+
+  const meta = document.getElementById("theme-color-meta");
+  if (meta) meta.setAttribute("content", isDark ? "#111210" : "#f6f4ef");
+
+  const btn = document.getElementById("theme-toggle");
+  const label = document.getElementById("theme-label");
+  if (btn) {
+    btn.setAttribute("aria-pressed", String(isDark));
+    btn.setAttribute("aria-label", isDark ? "Ativar modo claro" : "Ativar modo escuro");
+  }
+  if (label) {
+    label.textContent = isDark ? "Claro" : "Escuro";
+  }
+
+  if (persist) {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
+    } catch (_) {}
+  }
+}
+
+function initTheme() {
+  const current = document.documentElement.getAttribute("data-theme") || "light";
+  applyTheme(current, false);
+
+  const toggleBtn = document.getElementById("theme-toggle");
+  if (toggleBtn) {
+    toggleBtn.addEventListener("click", () => {
+      const next =
+        document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next, true);
+    });
+  }
+
+  if (window.matchMedia) {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    mq.addEventListener("change", (e) => {
+      try {
+        if (!localStorage.getItem(THEME_STORAGE_KEY)) {
+          applyTheme(e.matches ? "dark" : "light", false);
+        }
+      } catch (_) {}
+    });
+  }
+}
+
+/* Fluid Mobile & Section Navigation */
+function initNavigation() {
+  const navLinks = Array.from(document.querySelectorAll(".nav-pill[data-section]"));
+  const sections = navLinks
+    .map((link) => document.getElementById(link.dataset.section))
+    .filter(Boolean);
+
+  function setActiveNav(id) {
+    for (const link of navLinks) {
+      const isActive = link.dataset.section === id;
+      link.classList.toggle("active", isActive);
+      if (isActive) {
+        link.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      }
+    }
+  }
+
+  if ("IntersectionObserver" in window && sections.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) {
+          setActiveNav(visible[0].target.id);
+        }
+      },
+      { rootMargin: "-20% 0px -65% 0px", threshold: 0.01 }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+  }
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => setActiveNav(link.dataset.section));
+  });
+
+  const backToTop = document.getElementById("back-to-top");
+  if (backToTop) {
+    const updateVisibility = () => {
+      backToTop.classList.toggle("visible", window.scrollY > 420);
+    };
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+    updateVisibility();
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+}
+
+function populateYearFilter(medidas) {
+  const select = document.getElementById("filter-ano");
+  if (!select) return;
+  const years = Array.from(new Set(medidas.map((m) => Number(m.ano)).filter(Boolean))).sort(
+    (a, b) => b - a
+  );
+  select.innerHTML =
+    `<option value="todos">Todos os anos</option>` +
+    years.map((y) => `<option value="${y}">${y}</option>`).join("");
 }
 
 function renderHighlights(destaques) {
@@ -120,12 +232,17 @@ function applyFilters() {
 }
 
 async function init() {
+  initTheme();
+  initNavigation();
+
   try {
     const res = await fetch("./data/medidas.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
 
     allMedidas = data.medidas;
+    populateYearFilter(allMedidas);
+
     document.getElementById("update-stamp").textContent =
       `Última varredura autônoma: ${data.ultima_atualizacao_label}`;
     document.getElementById("nota-governo").textContent = data.nota_metodologica.contrapontos_governo;

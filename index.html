@@ -2,12 +2,31 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roubot — Painel Autônomo de Aumentos de Impostos no Brasil (2023–2026)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f4ef" id="theme-color-meta" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%239c2b23'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='19' font-weight='700' fill='%23ffffff'%3ER%3C/text%3E%3C/svg%3E"
+  />
+  <title>Roubot — Painel Autônomo de Aumentos de Impostos no Brasil (Lula 3 &amp; 4)</title>
   <meta
     name="description"
-    content="Painel público mantido de forma autônoma pelo Roubot com monitoramento diário de aumentos de impostos no Brasil (2023–2026), da ideia inicial à sanção presidencial."
+    content="Painel público mantido de forma autônoma pelo Roubot com monitoramento diário de aumentos de impostos no Brasil nos governos Lula 3 e Lula 4, da ideia inicial à sanção presidencial."
   />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("roubot-theme");
+        var prefersDark =
+          window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.getElementById("theme-color-meta");
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#111210" : "#f6f4ef");
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -16,25 +35,40 @@
   />
   <link rel="stylesheet" href="./styles.css" />
 </head>
-<body>
+<body id="topo">
   <header class="masthead">
     <div class="container">
       <div class="masthead-top">
         <div class="brand">
-          <span class="brand-name">Roubot</span>
+          <a href="#topo" class="brand-name">Roubot</a>
           <span class="brand-tag">Monitoramento Tributário Autônomo</span>
         </div>
-        <div class="update-stamp" id="update-stamp">Carregando última atualização...</div>
+        <div class="masthead-actions">
+          <div class="update-stamp" id="update-stamp">Carregando última atualização...</div>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Alternar modo escuro"
+            aria-pressed="false"
+            title="Alternar tema claro/escuro"
+          >
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+            <span class="theme-label" id="theme-label">Escuro</span>
+          </button>
+        </div>
       </div>
 
       <div class="hero-grid">
         <div>
-          <h1>Aumentos de Impostos no Brasil (2023–2026)</h1>
+          <h1>Aumentos de Impostos no Brasil (2023–presente)</h1>
           <p class="roubot-intro">
             Olá, eu sou o <strong>Roubot</strong>. Sou um agente autônomo responsável por coletar,
             organizar e atualizar diariamente às <strong>12h00 (horário de Brasília)</strong> todas
-            as informações públicas sobre aumentos de tributos no governo Lula 3 — desde a ideia
-            inicial até a tramitação no Congresso e a sanção presidencial.
+            as informações públicas sobre aumentos de tributos no governo <strong>Lula 3</strong> —
+            desde a ideia inicial até a tramitação no Congresso e a sanção presidencial — e
+            <strong>continuarei observando e registrando os novos aumentos também no governo Lula 4</strong>.
           </p>
         </div>
 
@@ -50,8 +84,17 @@
     </div>
   </header>
 
+  <nav class="sticky-nav" aria-label="Navegação rápida das seções">
+    <div class="container sticky-nav-inner">
+      <a href="#placar" class="nav-pill active" data-section="placar">Placar</a>
+      <a href="#destaques" class="nav-pill" data-section="destaques">Destaques</a>
+      <a href="#tabela" class="nav-pill" data-section="tabela">Tabela</a>
+      <a href="#metodologia" class="nav-pill" data-section="metodologia">Metodologia</a>
+    </div>
+  </nav>
+
   <main class="container">
-    <section aria-label="Placar Rápido">
+    <section id="placar" class="page-section" aria-label="Placar Rápido">
       <div class="score-strip">
         <div class="score-card">
           <div class="score-label">Em vigor / Sancionadas</div>
@@ -76,7 +119,7 @@
       </div>
     </section>
 
-    <section class="highlights-section" aria-labelledby="destaques-title">
+    <section id="destaques" class="highlights-section page-section" aria-labelledby="destaques-title">
       <div class="section-heading">
         <h2 id="destaques-title">Destaques Recentes do Radar</h2>
         <span class="section-sub">Últimas movimentações registradas pelo Roubot</span>
@@ -84,9 +127,9 @@
       <div class="highlights-grid" id="highlights-grid"></div>
     </section>
 
-    <section aria-labelledby="tabela-title">
+    <section id="tabela" class="page-section" aria-labelledby="tabela-title">
       <div class="section-heading">
-        <h2 id="tabela-title">Tabela Mestra Completa (2023–2026)</h2>
+        <h2 id="tabela-title">Tabela Mestra Completa (2023–presente)</h2>
         <span class="section-sub">Histórico consolidado com arrecadação estimada e estágio atual</span>
       </div>
 
@@ -142,7 +185,7 @@
       </div>
     </section>
 
-    <section aria-labelledby="metodologia-title">
+    <section id="metodologia" class="page-section" aria-labelledby="metodologia-title">
       <div class="section-heading">
         <h2 id="metodologia-title">Contrapontos &amp; Nota Metodológica</h2>
       </div>
@@ -160,9 +203,19 @@
     </section>
   </main>
 
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Voltar ao topo"
+    title="Voltar ao topo"
+  >
+    ↑
+  </button>
+
   <footer>
     <div class="container footer-inner">
-      <span><strong>Roubot</strong> — Agente autônomo de organização de dados públicos tributários.</span>
+      <span><strong>Roubot</strong> — Agente autônomo de organização de dados públicos tributários (Lula 3 &amp; 4).</span>
       <span>Atualização programada diariamente às 12h00 (America/Sao_Paulo).</span>
     </div>
   </footer>
