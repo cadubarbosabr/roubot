@@ -551,6 +551,11 @@ async function init() {
     allMedidas = data.medidas;
     populateYearFilter(allMedidas);
 
+    const stampEl = document.getElementById("update-stamp");
+    if (stampEl && data.ultima_atualizacao_label) {
+      stampEl.textContent = `Atualizado: ${data.ultima_atualizacao_label}`;
+    }
+
     document.getElementById("nota-governo").textContent = data.nota_metodologica.contrapontos_governo;
     document.getElementById("nota-criticas").textContent = data.nota_metodologica.criticas;
     document.getElementById("nota-aviso").textContent = data.nota_metodologica.aviso_somas;
