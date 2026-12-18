@@ -5,23 +5,23 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-17T12:00:00-03:00",
-  "ultima_atualizacao_label": "17 de dezembro de 2026, às 12h00 (BRT)",
+  "ultima_atualizacao": "2026-12-18T12:00:00-03:00",
+  "ultima_atualizacao_label": "18 de dezembro de 2026, às 12h00 (BRT)",
   "resumo": {
-    "total_poder360": "34+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada",
-    "total_ranking": "38 iniciativas mapeadas",
+    "total_poder360": "34+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada e LOA 2027 aprovada",
+    "total_ranking": "40 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
-    "arrecadacao_2026_parcial": "R$ 2,645 tri (jan–out/2026, +7% real)"
+    "arrecadacao_2026_parcial": "R$ 2,899 tri (jan–nov/2026, +6,99% real · recorde histórico)"
   },
   "impostometro": {
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 17/12/2026",
-    "total_brasil": "R$ 3,93 trilhões",
-    "total_brasil_exato": "R$ 3.935.148.910.420,00",
+    "periodo": "01/01/2026 a 18/12/2026",
+    "total_brasil": "R$ 3,94 trilhões",
+    "total_brasil_exato": "R$ 3.948.312.450.800,00",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
     "sp_valor": "R$ 1,47 trilhão",
     "sp_participacao": "37,39% do Brasil",
@@ -46,42 +46,68 @@
         "nota": "Antecipada em relação a 2025"
       },
       {
-        "marca": "R$ 3,93 tri",
-        "data": "17/12/2026",
-        "nota": "Acumulado parcial de 2026 (rumo à marca histórica de R$ 4 tri)"
+        "marca": "R$ 3,94 tri",
+        "data": "18/12/2026",
+        "nota": "Acumulado parcial de 2026 (rumo à marca histórica de R$ 4 tri antes do réveillon)"
       }
     ]
   },
   "destaques": [
     {
-      "tag": "novo",
-      "data": "17/12/2026",
-      "titulo": "Congresso vota Orçamento de 2027 (PLN 24) com acréscimo de R$ 31 Bi em receitas",
-      "descricao": "Parecer final da LOA 2027 apresentado nesta quinta-feira (17/12) para deliberação do Congresso Nacional eleva a previsão de receita líquida em R$ 31,5 bilhões (R$ 52,2 Bi bruta), incorporando a nova arrecadação da Lei 15.588/2026 (Cide-Digital, CSLL bancária e Sistema S) e reservando R$ 68,9 bilhões em emendas parlamentares.",
-      "fonte_nome": "Folha de S.Paulo / Agência Senado",
-      "fonte_url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
-    },
-    {
       "tag": "atualizado",
-      "data": "16/12/2026",
-      "titulo": "Alckmin sanciona Lei 15.588/2026: Cide-Digital, CSLL bancária e títulos isentos",
-      "descricao": "No exercício da Presidência, Geraldo Alckmin sancionou e publicou no DOU a Lei 15.588/2026 (origem no PL 6.155/26), criando a Cide-Digital (5%), elevando a CSLL bancária (25%), tributando LCI/LCA/CRI/CRA em 5% e dobrando a retenção do Sistema S (7%).",
-      "fonte_nome": "Poder360 / DOU",
-      "fonte_url": "https://www.poder360.com.br/poder-governo/governo-publica-lei-que-reune-medidas-do-novo-pacote-fiscal/"
+      "data": "18/12/2026",
+      "titulo": "Congresso aprova Orçamento de 2027 (PLN 24) com acréscimo de R$ 31,5 Bi em receitas",
+      "descricao": "O Congresso Nacional concluiu a votação do Orçamento da União (PLN 24/2026) e da LDO (PLN 2/2026) para 2027. O parecer final aprovado consolida a elevação de R$ 31,5 bilhões em receitas líquidas (R$ 52,2 Bi bruta) advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, Sistema S e títulos de renda fixa), projetando superávit de R$ 108,5 bilhões. Segue para sanção presidencial.",
+      "fonte_nome": "Agência Senado / Agência Câmara",
+      "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
     },
     {
       "tag": "novo",
-      "data": "16/12/2026",
-      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS em 2027",
-      "descricao": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamentou regime transitório que flexibiliza o pagamento do saldo definitivo dos novos tributos sobre consumo entre janeiro e outubro de 2027 para adaptação gradual das empresas.",
-      "fonte_nome": "Receita Federal",
-      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+      "data": "18/12/2026",
+      "titulo": "Arrecadação federal bate recorde em novembro (R$ 253,9 Bi) e soma R$ 2,899 tri em 2026",
+      "descricao": "Divulgação oficial da Receita Federal nesta sexta-feira (18/12) aponta arrecadação recorde de R$ 253,923 bilhões em novembro (+6,84% real ante 2025). De janeiro a novembro de 2026, o acumulado atingiu R$ 2,899 trilhões (+6,99% real), superando toda a arrecadação anual de 2025 (R$ 2,886 tri) antes mesmo do fechamento do ano.",
+      "fonte_nome": "Receita Federal / Estadão",
+      "fonte_url": "https://www.dgabc.com.br/Noticia/4375203/arrecadacao-soma-r-253-923-bi-em-novembro-alta-real-de-6-84-ante-novembro-de-2025"
+    },
+    {
+      "tag": "novo",
+      "data": "18/12/2026",
+      "titulo": "Receita Federal amplia lista da Dirbi com 38 novos benefícios e inclui CBS (IN 2.353)",
+      "descricao": "A Receita Federal publicou a Instrução Normativa RFB nº 2.353/2026, ampliando de 173 para 211 itens o rol de incentivos fiscais sujeitos a monitoramento obrigatório detalhado e disciplinando o controle da CBS a partir de janeiro de 2027 para coibir evasão e limitar renúncias fiscais.",
+      "fonte_nome": "Receita Federal / Fenacon",
+      "fonte_url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/"
     }
   ],
   "medidas": [
     {
-      "id": "resolucao61-cbs-2027",
+      "id": "loa2027-receitas-pln24",
+      "tag": "atualizado",
+      "ano": 2026,
+      "data": "18/12/2026",
+      "medida": "Orçamento 2027 (PLN 24/2026) e LDO — Acréscimo de receitas do pacote fiscal",
+      "resumo": "Congresso aprovou o Orçamento de 2027 incorporando receitas adicionais de R$ 31,5 Bi líquidas (R$ 52,2 Bi brutas) advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, retenção do Sistema S e títulos de renda fixa), com superávit projetado de R$ 108,5 Bi. Segue para sanção presidencial.",
+      "arrecadacao": "+R$ 31,5 Bi líquidos / R$ 52,2 Bi brutos (2027)",
+      "estagio": "sancao",
+      "estagio_label": "Aguarda sanção (PLN 24)",
+      "fonte_nome": "Agência Senado",
+      "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+    },
+    {
+      "id": "in2353-dirbi-cbs-2026",
       "tag": "novo",
+      "ano": 2026,
+      "data": "18/12/2026",
+      "medida": "IN RFB 2.353/2026 — Ampliação da Dirbi (+38 benefícios e CBS)",
+      "resumo": "Receita Federal amplia o rol de benefícios tributários sujeitos a declaração obrigatória detalhada de 173 para 211 itens (+38 incentivos) e inclui controle da CBS a partir de jan/2027, ampliando o cerco a renúncias fiscais e desonerações.",
+      "arrecadacao": "Fiscalização de renúncias / R$ 20 Bi a R$ 30 Bi (mitigação)",
+      "estagio": "vigor",
+      "estagio_label": "Em vigor (IN 2.353)",
+      "fonte_nome": "Receita Federal",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi"
+    },
+    {
+      "id": "resolucao61-cbs-2027",
+      "tag": "",
       "ano": 2026,
       "data": "11/12/2026",
       "medida": "Resolução 61/2026 do Senado — Alíquota de referência da CBS (10,5%)",
