@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-19T12:00:00-03:00",
-  "ultima_atualizacao_label": "19 de dezembro de 2026, às 12h00 (BRT)",
+  "ultima_atualizacao": "2026-12-20T12:00:00-03:00",
+  "ultima_atualizacao_label": "20 de dezembro de 2026, às 12h00 (BRT)",
   "resumo": {
-    "total_poder360": "34+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LOA 2027 aprovada e STF validando CBS/IBS 2027",
-    "total_ranking": "41 iniciativas mapeadas",
+    "total_poder360": "34+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LOA 2027 aprovada e acordo de testes da reforma tributária ao STF",
+    "total_ranking": "42 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,12 +19,12 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 19/12/2026",
-    "total_brasil": "R$ 3,96 trilhões",
-    "total_brasil_exato": "R$ 3.962.845.120.350,00",
+    "periodo": "01/01/2026 a 20/12/2026",
+    "total_brasil": "R$ 3,97 trilhões",
+    "total_brasil_exato": "R$ 3.974.150.840.120,00",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
     "sp_valor": "R$ 1,48 trilhão",
-    "sp_participacao": "37,40% do Brasil",
+    "sp_participacao": "37,39% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
     "gasto_brasil": "R$ 5+ trilhões",
@@ -46,8 +46,8 @@
         "nota": "Alcançada com 9 dias de antecedência frente a 2025"
       },
       {
-        "marca": "R$ 3,96 tri",
-        "data": "19/12/2026",
+        "marca": "R$ 3,97 tri",
+        "data": "20/12/2026",
         "nota": "Acumulado de 2026 (rumo aos R$ 4 tri projetados pela ACSP para 22 de dezembro)"
       }
     ]
@@ -55,33 +55,46 @@
   "destaques": [
     {
       "tag": "novo",
-      "data": "18/12/2026",
-      "titulo": "STF forma maioria para manter cobrança teste de IBS e CBS a partir de janeiro de 2027",
-      "descricao": "O Supremo Tribunal Federal formou maioria em julgamento virtual para rejeitar ações que pediam a suspensão ou adiamento da cobrança do IBS (0,1%) e da CBS (0,9%) em 2027. A Corte entendeu que o regime de teste da reforma tributária não ofende a anterioridade nonagesimal.",
-      "fonte_nome": "Migalhas / STF",
-      "fonte_url": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027"
+      "data": "19/12/2026",
+      "titulo": "Governo propõe ao STF prorrogar testes da reforma e adiar CBS e IBS para 1º de março de 2027",
+      "descricao": "O Ministério da Fazenda, a AGU e o Comitê Gestor do IBS protocolaram proposta de acordo no STF acolhendo pleito do setor produtivo para estender por 60 dias (janeiro e fevereiro de 2027) a fase de testes e homologação dos sistemas fiscais. Se o STF homologar, a cobrança de CBS (0,9%), IBS (0,1%) e Imposto Seletivo começará em 1º de março de 2027, mantendo-se PIS, Cofins, IPI e IOF-Seguros em vigor integral durante janeiro e fevereiro.",
+      "fonte_nome": "Ministério da Fazenda / Exame",
+      "fonte_url": "https://exame.com/economia/governo-propoe-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/"
     },
     {
       "tag": "atualizado",
       "data": "18/12/2026",
       "titulo": "Congresso conclui votação do Orçamento 2027 (PLN 24) incorporando R$ 31,5 Bi da Lei 15.588/2026",
-      "descricao": "O Congresso Nacional concluiu a votação da LOA 2027 (PLN 24/2026) e LDO para 2027, consolidando a elevação de R$ 31,5 bilhões líquidos em receitas advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, Sistema S e títulos isentos). O Ministério do Planejamento defendeu o superávit de R$ 108,5 Bi e rebateu alertas da IFI sobre risco de frustração.",
+      "descricao": "O Congresso Nacional concluiu a votação da LOA 2027 (PLN 24/2026) e LDO para 2027, consolidando a elevação de R$ 31,5 bilhões líquidos em receitas advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, Sistema S e títulos isentos). O texto segue para sanção presidencial.",
       "fonte_nome": "Agência Senado / Estadão",
       "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
     },
     {
-      "tag": "novo",
+      "tag": "atualizado",
       "data": "18/12/2026",
-      "titulo": "Receita Federal amplia lista da Dirbi com 38 novos benefícios e inclui CBS (IN 2.353)",
-      "descricao": "A Receita Federal publicou a Instrução Normativa RFB nº 2.353/2026, ampliando de 173 para 211 itens o rol de incentivos fiscais sujeitos a monitoramento obrigatório detalhado e disciplinando o controle da CBS a partir de janeiro de 2027 para coibir evasão e limitar renúncias fiscais.",
+      "titulo": "Receita Federal intensifica cerco com Dirbi ampliada (IN 2.353) e novas regras de retenção (IN 2.356)",
+      "descricao": "A Receita Federal atualizou o arcabouço fiscal de 2027: ampliou para 211 incentivos a obrigatoriedade da Dirbi (incluindo CBS) e publicou a IN RFB nº 2.356/2026, disciplinando a retenção ampla de IRRF e CSLL sobre contratos públicos para fechar brechas arrecadatórias a partir de janeiro.",
       "fonte_nome": "Receita Federal / Fenacon",
       "fonte_url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/"
     }
   ],
   "medidas": [
     {
-      "id": "stf-cobranca-ibs-cbs-2027",
+      "id": "acordo-stf-reforma-tributaria-marco-2027",
       "tag": "novo",
+      "ano": 2026,
+      "data": "19/12/2026",
+      "medida": "Acordo Fazenda/AGU no STF — Prorrogação de testes e cobrança de CBS/IBS para março/2027",
+      "resumo": "Ministério da Fazenda, AGU e Comitê Gestor do IBS propuseram ao STF acordo para estender o período de adaptação das empresas em janeiro e fevereiro de 2027, adiando o início da cobrança da CBS (0,9%), IBS (0,1%) e Imposto Seletivo para 1º de março de 2027, preservando PIS, Cofins, IPI e IOF-Seguros em vigor até 28/02.",
+      "arrecadacao": "Mantém PIS/Cofins/IPI no 1º bimestre e posterga novos tributos para março/2027",
+      "estagio": "ideia",
+      "estagio_label": "Proposta ao STF",
+      "fonte_nome": "Ministério da Fazenda / Exame",
+      "fonte_url": "https://exame.com/economia/governo-propoe-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/"
+    },
+    {
+      "id": "stf-cobranca-ibs-cbs-2027",
+      "tag": "",
       "ano": 2026,
       "data": "18/12/2026",
       "medida": "STF — Validação da cobrança de IBS e CBS em 2027",
@@ -107,7 +120,7 @@
     },
     {
       "id": "in2353-dirbi-cbs-2026",
-      "tag": "novo",
+      "tag": "",
       "ano": 2026,
       "data": "18/12/2026",
       "medida": "IN RFB 2.353/2026 — Ampliação da Dirbi (+38 benefícios e CBS)",
