@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-20T12:00:00-03:00",
-  "ultima_atualizacao_label": "20 de dezembro de 2026, às 12h00 (BRT)",
+  "ultima_atualizacao": "2026-12-21T12:00:00-03:00",
+  "ultima_atualizacao_label": "21 de dezembro de 2026, às 12h00 (BRT)",
   "resumo": {
     "total_poder360": "34+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LOA 2027 aprovada e acordo de testes da reforma tributária ao STF",
-    "total_ranking": "42 iniciativas mapeadas",
+    "total_ranking": "43 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,11 +19,11 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 20/12/2026",
-    "total_brasil": "R$ 3,97 trilhões",
-    "total_brasil_exato": "R$ 3.974.150.840.120,00",
+    "periodo": "01/01/2026 a 21/12/2026",
+    "total_brasil": "R$ 3,98 trilhões",
+    "total_brasil_exato": "R$ 3.984.956.146.374,21",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,48 trilhão",
+    "sp_valor": "R$ 1,42 trilhão",
     "sp_participacao": "37,39% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
@@ -46,51 +46,64 @@
         "nota": "Alcançada com 9 dias de antecedência frente a 2025"
       },
       {
-        "marca": "R$ 3,97 tri",
-        "data": "20/12/2026",
-        "nota": "Acumulado de 2026 (rumo aos R$ 4 tri projetados pela ACSP para 22 de dezembro)"
+        "marca": "R$ 3,98 tri",
+        "data": "21/12/2026",
+        "nota": "Acumulado de 2026 até 21/12 (véspera dos R$ 4 tri projetados pela ACSP para 22 de dezembro)"
       }
     ]
   },
   "destaques": [
     {
-      "tag": "novo",
-      "data": "19/12/2026",
-      "titulo": "Governo propõe ao STF prorrogar testes da reforma e adiar CBS e IBS para 1º de março de 2027",
-      "descricao": "O Ministério da Fazenda, a AGU e o Comitê Gestor do IBS protocolaram proposta de acordo no STF acolhendo pleito do setor produtivo para estender por 60 dias (janeiro e fevereiro de 2027) a fase de testes e homologação dos sistemas fiscais. Se o STF homologar, a cobrança de CBS (0,9%), IBS (0,1%) e Imposto Seletivo começará em 1º de março de 2027, mantendo-se PIS, Cofins, IPI e IOF-Seguros em vigor integral durante janeiro e fevereiro.",
-      "fonte_nome": "Ministério da Fazenda / Exame",
-      "fonte_url": "https://exame.com/economia/governo-propoe-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/"
+      "tag": "atualizado",
+      "data": "21/12/2026",
+      "titulo": "Governo protocola cálculo no STF: adiamento da CBS e do IBS para março/2027 pode custar até R$ 11,3 bilhões",
+      "descricao": "Documento da AGU encaminhado ao STF estima impacto fiscal líquido de até R$ 11,3 bilhões em 2027 pelo adiamento de dois meses da CBS e do IBS. A perda temporária de arrecadação nos primeiros 60 dias pode atingir R$ 16,9 bilhões, mitigada pela manutenção das alíquotas cheias de PIS, Cofins e IPI até 28 de fevereiro. Proposta de acordo aguarda homologação do Supremo.",
+      "fonte_nome": "G1 / Exame / STF",
+      "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
+    },
+    {
+      "tag": "atualizado",
+      "data": "21/12/2026",
+      "titulo": "Impostômetro atinge R$ 3,98 trilhões e ACSP projeta recorde histórico de R$ 4 tri nesta terça-feira (22/12)",
+      "descricao": "O painel da ACSP/IBPT alcançou R$ 3,984 trilhões pagos em tributos pelos brasileiros em 2026. A barreira dos R$ 4 trilhões será atingida pela primeira vez na história neste 22 de dezembro — decorridos apenas 85 dias desde a marca de R$ 3 tri em setembro —, impulsionada pelo recorde na arrecadação federal de janeiro a novembro.",
+      "fonte_nome": "Impostômetro (ACSP / IBPT)",
+      "fonte_url": "https://impostometro.com.br/"
     },
     {
       "tag": "atualizado",
       "data": "18/12/2026",
       "titulo": "Congresso conclui votação do Orçamento 2027 (PLN 24) incorporando R$ 31,5 Bi da Lei 15.588/2026",
-      "descricao": "O Congresso Nacional concluiu a votação da LOA 2027 (PLN 24/2026) e LDO para 2027, consolidando a elevação de R$ 31,5 bilhões líquidos em receitas advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, Sistema S e títulos isentos). O texto segue para sanção presidencial.",
+      "descricao": "O Congresso Nacional concluiu a votação da LOA 2027 (PLN 24/2026) e da LDO para 2027, consolidando a elevação de R$ 31,5 bilhões líquidos em receitas advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, Sistema S e títulos isentos). O texto segue para sanção presidencial.",
       "fonte_nome": "Agência Senado / Estadão",
       "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
-    },
-    {
-      "tag": "atualizado",
-      "data": "18/12/2026",
-      "titulo": "Receita Federal intensifica cerco com Dirbi ampliada (IN 2.353) e novas regras de retenção (IN 2.356)",
-      "descricao": "A Receita Federal atualizou o arcabouço fiscal de 2027: ampliou para 211 incentivos a obrigatoriedade da Dirbi (incluindo CBS) e publicou a IN RFB nº 2.356/2026, disciplinando a retenção ampla de IRRF e CSLL sobre contratos públicos para fechar brechas arrecadatórias a partir de janeiro.",
-      "fonte_nome": "Receita Federal / Fenacon",
-      "fonte_url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/"
     }
   ],
   "medidas": [
     {
       "id": "acordo-stf-reforma-tributaria-marco-2027",
-      "tag": "novo",
+      "tag": "atualizado",
       "ano": 2026,
-      "data": "19/12/2026",
+      "data": "21/12/2026",
       "medida": "Acordo Fazenda/AGU no STF — Prorrogação de testes e cobrança de CBS/IBS para março/2027",
-      "resumo": "Ministério da Fazenda, AGU e Comitê Gestor do IBS propuseram ao STF acordo para estender o período de adaptação das empresas em janeiro e fevereiro de 2027, adiando o início da cobrança da CBS (0,9%), IBS (0,1%) e Imposto Seletivo para 1º de março de 2027, preservando PIS, Cofins, IPI e IOF-Seguros em vigor até 28/02.",
-      "arrecadacao": "Mantém PIS/Cofins/IPI no 1º bimestre e posterga novos tributos para março/2027",
+      "resumo": "Ministério da Fazenda, AGU e Comitê Gestor do IBS protocolaram proposta no STF acolhendo pedido do setor produtivo para estender por 60 dias a fase de testes e homologação dos sistemas fiscais. Memorial da AGU em 21/12 calcula impacto fiscal de até R$ 11,3 bilhões em 2027 (perda transitória de até R$ 16,9 bilhões no 1º bimestre), mantendo PIS, Cofins e IPI ativos até 28/02. Aguarda homologação do STF.",
+      "arrecadacao": "Impacto fiscal de até R$ 11,3 Bi (2027) / posterga cobrança e mantém PIS/Cofins no 1º bimestre",
       "estagio": "ideia",
       "estagio_label": "Proposta ao STF",
-      "fonte_nome": "Ministério da Fazenda / Exame",
-      "fonte_url": "https://exame.com/economia/governo-propoe-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/"
+      "fonte_nome": "G1 / Exame / STF",
+      "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
+    },
+    {
+      "id": "receita-vedacao-compensacao-cbs-indebitos",
+      "tag": "novo",
+      "ano": 2026,
+      "data": "18/12/2026",
+      "medida": "Receita Federal (IN 2.355/2026 e Cosit) — Vedação à compensação da CBS com indébitos judiciais",
+      "resumo": "A Receita Federal fixou orientação vinculante e disciplinou o PUC (Pedido de Utilização de Créditos) na IN RFB nº 2.355/2026, vedando expressamente a compensação da nova CBS com indébitos tributários federais anteriores reconhecidos judicialmente (como a exclusão do ICMS do PIS/Cofins), exigindo recolhimento da CBS em dinheiro e desacelerando a recuperação de créditos fiscais pelo setor produtivo.",
+      "arrecadacao": "Restrição a compensações / preservação de fluxo de caixa da União",
+      "estagio": "vigor",
+      "estagio_label": "Em vigor (IN 2.355)",
+      "fonte_nome": "Receita Federal / Consultor Jurídico",
+      "fonte_url": "https://www.conjur.com.br/"
     },
     {
       "id": "stf-cobranca-ibs-cbs-2027",
