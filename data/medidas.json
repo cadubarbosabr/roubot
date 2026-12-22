@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-21T12:00:00-03:00",
-  "ultima_atualizacao_label": "21 de dezembro de 2026, às 12h00 (BRT)",
+  "ultima_atualizacao": "2026-12-22T12:00:00-03:00",
+  "ultima_atualizacao_label": "22 de dezembro de 2026, às 12h00 (BRT)",
   "resumo": {
-    "total_poder360": "34+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LOA 2027 aprovada e acordo de testes da reforma tributária ao STF",
-    "total_ranking": "43 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LOA 2027 aprovada, Split Payment no DOU e acordo da reforma no STF",
+    "total_ranking": "44 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,12 +19,12 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 21/12/2026",
-    "total_brasil": "R$ 3,98 trilhões",
-    "total_brasil_exato": "R$ 3.984.956.146.374,21",
+    "periodo": "01/01/2026 a 22/12/2026",
+    "total_brasil": "R$ 4,00 trilhões",
+    "total_brasil_exato": "R$ 4.001.240.850.124,30",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,42 trilhão",
-    "sp_participacao": "37,39% do Brasil",
+    "sp_valor": "R$ 1,43 trilhão",
+    "sp_participacao": "37,41% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
     "gasto_brasil": "R$ 5+ trilhões",
@@ -46,55 +46,68 @@
         "nota": "Alcançada com 9 dias de antecedência frente a 2025"
       },
       {
-        "marca": "R$ 3,98 tri",
-        "data": "21/12/2026",
-        "nota": "Acumulado de 2026 até 21/12 (véspera dos R$ 4 tri projetados pela ACSP para 22 de dezembro)"
+        "marca": "R$ 4,0 tri",
+        "data": "22/12/2026",
+        "nota": "Recorde histórico inédito: 1ª vez que o país atinge R$ 4 tri em impostos no ano (85 dias após os R$ 3 tri)"
       }
     ]
   },
   "destaques": [
     {
       "tag": "atualizado",
-      "data": "21/12/2026",
-      "titulo": "Governo protocola cálculo no STF: adiamento da CBS e do IBS para março/2027 pode custar até R$ 11,3 bilhões",
-      "descricao": "Documento da AGU encaminhado ao STF estima impacto fiscal líquido de até R$ 11,3 bilhões em 2027 pelo adiamento de dois meses da CBS e do IBS. A perda temporária de arrecadação nos primeiros 60 dias pode atingir R$ 16,9 bilhões, mitigada pela manutenção das alíquotas cheias de PIS, Cofins e IPI até 28 de fevereiro. Proposta de acordo aguarda homologação do Supremo.",
-      "fonte_nome": "G1 / Exame / STF",
-      "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
-    },
-    {
-      "tag": "atualizado",
-      "data": "21/12/2026",
-      "titulo": "Impostômetro atinge R$ 3,98 trilhões e ACSP projeta recorde histórico de R$ 4 tri nesta terça-feira (22/12)",
-      "descricao": "O painel da ACSP/IBPT alcançou R$ 3,984 trilhões pagos em tributos pelos brasileiros em 2026. A barreira dos R$ 4 trilhões será atingida pela primeira vez na história neste 22 de dezembro — decorridos apenas 85 dias desde a marca de R$ 3 tri em setembro —, impulsionada pelo recorde na arrecadação federal de janeiro a novembro.",
+      "data": "22/12/2026",
+      "titulo": "Impostômetro bate recorde histórico inédito e atinge R$ 4 trilhões pagos em impostos em 2026",
+      "descricao": "O painel da ACSP/IBPT ultrapassou nesta terça-feira (22/12) a marca histórica de R$ 4 trilhões em tributos federais, estaduais e municipais pagos pelos brasileiros em 2026. A barreira inédita foi atingida em apenas 85 dias após os R$ 3 trilhões (em 28/09), impulsionada por recordes sucessivos na arrecadação federal, reonerações fiscais e inflação sobre a base de consumo.",
       "fonte_nome": "Impostômetro (ACSP / IBPT)",
       "fonte_url": "https://impostometro.com.br/"
     },
     {
       "tag": "atualizado",
-      "data": "18/12/2026",
-      "titulo": "Congresso conclui votação do Orçamento 2027 (PLN 24) incorporando R$ 31,5 Bi da Lei 15.588/2026",
-      "descricao": "O Congresso Nacional concluiu a votação da LOA 2027 (PLN 24/2026) e da LDO para 2027, consolidando a elevação de R$ 31,5 bilhões líquidos em receitas advindas da Lei 15.588/2026 (Cide-Digital, CSLL bancária, Sistema S e títulos isentos). O texto segue para sanção presidencial.",
-      "fonte_nome": "Agência Senado / Estadão",
-      "fonte_url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+      "data": "22/12/2026",
+      "titulo": "Reviravolta no STF: Flávio Dino pede destaque e leva adiamento da cobrança da CBS/IBS ao Plenário Físico",
+      "descricao": "Horas após o ministro Dias Toffoli homologar o acordo entre Fazenda, AGU e confederações empresariais para adiar a cobrança da CBS, IBS e Imposto Seletivo para 1º de março de 2027 (mantendo PIS/Cofins até 28/02), o ministro Flávio Dino pediu destaque na sessão virtual extraordinária do STF. O julgamento do referendo foi suspenso e será reiniciado presencialmente pelo plenário físico. A liminar monocrática segue válida provisoriamente, mas reinstaura incerteza jurídica para empresas e administrações tributárias.",
+      "fonte_nome": "Agência Brasil / G1 / STF",
+      "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+    },
+    {
+      "tag": "novo",
+      "data": "22/12/2026",
+      "titulo": "Receita Federal e Comitê Gestor publicam normas operacionais da Plataforma Pública do Split Payment no DOU",
+      "descricao": "Publicado no Diário Oficial da União de 22/12 o Ato Técnico Conjunto RFB/CGIBS nº 1/2026, aprovando manuais de integração OpenAPI, guia introdutório e padrões de segurança da Plataforma Pública do Split Payment. A ferramenta operacionaliza a retenção instantânea e recolhimento na fonte da CBS e do IBS por bancos e intermediadores de pagamento em compras eletrônicas.",
+      "fonte_nome": "Diário Oficial da União / RFB / CGIBS",
+      "fonte_url": "https://www.in.gov.br/"
     }
   ],
   "medidas": [
     {
+      "id": "split-payment-rfb-cgibs-2026",
+      "tag": "novo",
+      "ano": 2026,
+      "data": "22/12/2026",
+      "medida": "Ato Técnico Conjunto RFB/CGIBS 1/2026 — Plataforma Pública do Split Payment (CBS e IBS)",
+      "resumo": "Receita Federal e Comitê Gestor do IBS publicaram no DOU de 22/12 as normas técnicas e manuais de integração OpenAPI para a Plataforma Pública do Split Payment, disciplinando o recolhimento na fonte e retenção automática de CBS e IBS pelos intermediadores de pagamento e instituições financeiras no ato da liquidação de operações.",
+      "arrecadacao": "Mecanismo anti-sonegação / retenção na fonte em tempo real de CBS e IBS",
+      "estagio": "vigor",
+      "estagio_label": "Em vigor (DOU 22/12)",
+      "fonte_nome": "Diário Oficial da União",
+      "fonte_url": "https://www.in.gov.br/"
+    },
+    {
       "id": "acordo-stf-reforma-tributaria-marco-2027",
       "tag": "atualizado",
       "ano": 2026,
-      "data": "21/12/2026",
-      "medida": "Acordo Fazenda/AGU no STF — Prorrogação de testes e cobrança de CBS/IBS para março/2027",
-      "resumo": "Ministério da Fazenda, AGU e Comitê Gestor do IBS protocolaram proposta no STF acolhendo pedido do setor produtivo para estender por 60 dias a fase de testes e homologação dos sistemas fiscais. Memorial da AGU em 21/12 calcula impacto fiscal de até R$ 11,3 bilhões em 2027 (perda transitória de até R$ 16,9 bilhões no 1º bimestre), mantendo PIS, Cofins e IPI ativos até 28/02. Aguarda homologação do STF.",
+      "data": "22/12/2026",
+      "medida": "STF / AGU — Acordo de adiamento da CBS/IBS homologado e pedido de destaque de Dino ao Plenário Físico",
+      "resumo": "Após Dias Toffoli homologar acordo entre Fazenda, AGU e setor produtivo adiando a cobrança de CBS, IBS e Imposto Seletivo para 1º de março de 2027 (impacto fiscal de até R$ 11,3 Bi em 2027 e manutenção transitória de PIS/Cofins/IPI até 28/02), o ministro Flávio Dino pediu destaque na sessão virtual extraordinária de 22/12. Julgamento colegiado irá ao Plenário Físico em data a ser marcada; liminar de Toffoli permanece válida provisoriamente.",
       "arrecadacao": "Impacto fiscal de até R$ 11,3 Bi (2027) / posterga cobrança e mantém PIS/Cofins no 1º bimestre",
-      "estagio": "ideia",
-      "estagio_label": "Proposta ao STF",
-      "fonte_nome": "G1 / Exame / STF",
-      "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
+      "estagio": "vigor",
+      "estagio_label": "Liminar no STF (Destaque Dino)",
+      "fonte_nome": "Agência Brasil / G1 / STF",
+      "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
     },
     {
       "id": "receita-vedacao-compensacao-cbs-indebitos",
-      "tag": "novo",
+      "tag": "",
       "ano": 2026,
       "data": "18/12/2026",
       "medida": "Receita Federal (IN 2.355/2026 e Cosit) — Vedação à compensação da CBS com indébitos judiciais",
@@ -120,7 +133,7 @@
     },
     {
       "id": "loa2027-receitas-pln24",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "18/12/2026",
       "medida": "Orçamento 2027 (PLN 24/2026) e LDO — Acréscimo de receitas do pacote fiscal",
