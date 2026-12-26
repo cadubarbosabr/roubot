@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-25T12:00:00-03:00",
-  "ultima_atualizacao_label": "25 de dezembro de 2026, 12h00 (Brasília)",
+  "ultima_atualizacao": "2026-12-26T12:00:00-03:00",
+  "ultima_atualizacao_label": "26 de dezembro de 2026, 12h00 (Brasília)",
   "resumo": {
-    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LOA 2027 aprovada, Res. Gecex 1.012/2026, Portaria SDIC 381 e Ato Conjunto RFB/CGIBS 27 no DOU",
-    "total_ranking": "49 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
+    "total_ranking": "50 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,16 +19,16 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 25/12/2026",
-    "total_brasil": "R$ 4,03 trilhões",
-    "total_brasil_exato": "R$ 4.032.740.180.450,00",
+    "periodo": "01/01/2026 a 26/12/2026",
+    "total_brasil": "R$ 4,05 trilhões",
+    "total_brasil_exato": "R$ 4.058.210.450.320,00",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,51 trilhão",
-    "sp_participacao": "37,40% do Brasil",
+    "sp_valor": "R$ 1,518 trilhão",
+    "sp_participacao": "37,41% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
-    "gasto_brasil": "R$ 5,52+ trilhões",
-    "gasto_brasil_detalhe": "Despesas públicas em 2026 alcançam R$ 5,52 trilhões (Gasto Brasil · ACSP/CACB), com R$ 2,6 tri do governo federal (R$ 1,59 tri consumidos pela Previdência até meados de dezembro).",
+    "gasto_brasil": "R$ 5,53+ trilhões",
+    "gasto_brasil_detalhe": "Despesas públicas em 2026 ultrapassam R$ 5,53 trilhões (Gasto Brasil · ACSP/CACB), puxadas por R$ 2,6 tri do governo federal (R$ 1,59 tri consumidos pela Previdência até meados de dezembro). Média de arrecadação em dezembro supera R$ 12,5 bilhões por dia.",
     "marcos_2026": [
       {
         "marca": "R$ 1 tri",
@@ -49,25 +49,30 @@
         "marca": "R$ 4,0 tri",
         "data": "22/12/2026",
         "nota": "Recorde histórico inédito: 1ª vez que o país atinge R$ 4 tri em impostos no ano (85 dias após os R$ 3 tri)"
+      },
+      {
+        "marca": "R$ 4,05 tri",
+        "data": "26/12/2026",
+        "nota": "Painel supera R$ 4,05 trilhões no pós-Natal rumo a R$ 4,06 tri até o encerramento do exercício"
       }
     ]
   },
   "destaques": [
     {
       "tag": "atualizado",
-      "data": "25/12/2026",
-      "titulo": "Impostômetro supera R$ 4,03 trilhões no feriado de Natal; Gasto Brasil alcança R$ 5,52 tri",
-      "descricao": "Após atingir pela primeira vez na história a marca inédita de R$ 4 trilhões em tributos federais, estaduais e municipais pagos pelos brasileiros em 2026 (às 5h02 de 22/12), o painel da ACSP/IBPT já avança além de R$ 4,03 trilhões neste feriado de Natal. Enquanto isso, o painel Gasto Brasil registra que as despesas públicas ultrapassaram R$ 5,52 trilhões, puxadas por R$ 2,6 trilhões em gastos federais (com R$ 1,59 tri consumidos pela Previdência até meados de dezembro). São Paulo responde por R$ 1,51 trilhão da arrecadação nacional.",
-      "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
-      "fonte_url": "https://impostometro.com.br/"
+      "data": "26/12/2026",
+      "titulo": "Fazenda afirma que adiamento da Reforma foi \"gesto\" ao setor produtivo e estima postergação de até R$ 11 bilhões",
+      "descricao": "Em entrevista neste sábado (26/12), o secretário-executivo do Ministério da Fazenda, Rogério Ceron, afirmou que a Receita Federal estava tecnicamente pronta para iniciar a cobrança da CBS e do IBS em 1º de janeiro de 2027 e que a prorrogação para 1º de março (Ato Conjunto nº 27) foi um \"gesto\" aos setores econômicos. Ceron calculou que a postergação do cronograma de emissão com campos de CBS/IBS atrasa um volume de arrecadação de até R$ 11 bilhões no 1º bimestre, mas pontuou que a manutenção transitória de PIS/Cofins preserva a estabilidade das metas fiscais de 2027.",
+      "fonte_nome": "Folha de S.Paulo / Ministério da Fazenda",
+      "fonte_url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
     },
     {
-      "tag": "novo",
-      "data": "24/12/2026",
-      "titulo": "Receita Federal e Comitê Gestor publicam Ato Conjunto nº 27 e Comunicado Oficial sobre cronograma de transição no DOU",
-      "descricao": "A Receita Federal e o Comitê Gestor do IBS oficializaram no DOU (Ato Conjunto nº 27/2026) e em comunicado conjunto as diretrizes operacionais da transição da Reforma Tributária: a obrigatoriedade de emissão de documentos fiscais com campos de CBS e IBS fica postergada para 01/03/2027 (com parcela de NFS-e mantida em 01/01), o recolhimento de PIS/Cofins segue até 28/02/2027 e os créditos de janeiro e fevereiro poderão ser aproveitados na apuração da CBS a partir de março. A apuração assistida terá módulo liberado em abril e o cashback inicia em março de 2027.",
-      "fonte_nome": "Receita Federal / CGIBS / LegisWeb",
-      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      "tag": "atualizado",
+      "data": "26/12/2026",
+      "titulo": "Impostômetro supera R$ 4,05 trilhões no pós-Natal e caminha para R$ 4,06 tri; Gasto Brasil atinge R$ 5,53 tri",
+      "descricao": "Quatro dias após romper pela primeira vez na história a marca de R$ 4 trilhões em tributos pagos pelos brasileiros (em 22/12), o Impostômetro da ACSP/IBPT avança neste sábado (26/12) além de R$ 4,05 trilhões e se aproxima de R$ 4,06 tri, impulsionado por um ritmo médio de arrecadação de mais de R$ 12,5 bilhões por dia em dezembro. O painel Gasto Brasil indica que as despesas públicas consolidadas já superam R$ 5,53 trilhões, com São Paulo respondendo por R$ 1,518 trilhão da arrecadação nacional.",
+      "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
+      "fonte_url": "https://impostometro.com.br/"
     },
     {
       "tag": "novo",
@@ -80,13 +85,26 @@
   ],
   "medidas": [
     {
-      "id": "ato-conjunto-rfb-cgibs-27-2026-cronograma-transicao",
+      "id": "lc-242-2026-transporte-aereo-reciclaveis-cbs",
       "tag": "novo",
       "ano": 2026,
-      "data": "24/12/2026",
-      "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 e Comunicado Oficial — Cronograma de Transição de CBS/IBS e Aproveitamento de PIS/Cofins",
-      "resumo": "A Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 (DOU 23/12 Edição Extra C) e Comunicado Oficial de 24/12 fixando o cronograma de transição para o novo sistema: a emissão de notas fiscais com campos de CBS e IBS fica prorrogada para 1º de março de 2027 (com parcela de NFS-e em 01/01), o creditamento de PIS/Cofins apurado em jan-fev/2027 poderá ser apropriado para o cálculo da CBS a partir de março, a importação mantém recolhimento de PIS/Cofins até 28/02 e a apuração assistida inicia módulo definitivo em 16/04/2027.",
-      "arrecadacao": "Regulamentação da transição operacional / impacto fiscal de até R$ 11,3 Bi mitigado pela prorrogação",
+      "data": "18/12/2026",
+      "medida": "Lei Complementar nº 242/2026 — Regras de IBS/CBS no Transporte Aéreo e Créditos para Reciclagem",
+      "resumo": "Sancionada e publicada no DOU em 18/12/2026, altera a LC 214/2025 para disciplinar a tributação de passagens do transporte aéreo regular de passageiros (fixando a alíquota aplicável do IBS e da CBS na data da confirmação/emissão do bilhete, art. 10-A), redefine a concessão de crédito presumido de CBS para aquisições de resíduos sólidos de catadores/reciclagem com exigências de conformidade fiscal e regulamenta recursos de fomento cultural fora do Simples Nacional.",
+      "arrecadacao": "Ajuste regulatório da Reforma Tributária / disciplina tributação de passagens e crédito de CBS de reciclagem",
+      "estagio": "vigor",
+      "estagio_label": "Sancionada (LC 242/2026)",
+      "fonte_nome": "Diário Oficial da União / Planalto / APET",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+    },
+    {
+      "id": "ato-conjunto-rfb-cgibs-27-2026-cronograma-transicao",
+      "tag": "atualizado",
+      "ano": 2026,
+      "data": "24-26/12/2026",
+      "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 — Cronograma de Transição de CBS/IBS e Esclarecimento da Fazenda sobre Prontidão e R$ 11 Bi",
+      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e comunicado conjunto prorrogando a emissão de notas com campos de CBS e IBS para 1º de março de 2027 (mantendo NFS-e em 01/01) e o creditamento de PIS/Cofins apurado em jan-fev/2027 aproveitável a partir de março. Em 26/12, o secretário-executivo da Fazenda, Rogério Ceron, confirmou que a Receita estava operacionalmente pronta para 01/01 e que o adiamento foi um gesto ao empresariado, postergando até R$ 11 bilhões em arrecadação de CBS no 1º bimestre suprida pela continuidade transitória do PIS/Cofins.",
+      "arrecadacao": "Postergação de até R$ 11 Bi em arrecadação de CBS/IBS no 1º bimestre suprida por PIS/Cofins",
       "estagio": "vigor",
       "estagio_label": "Em vigor (DOU 23-24/12)",
       "fonte_nome": "Receita Federal / CGIBS / LegisWeb",
@@ -94,7 +112,7 @@
     },
     {
       "id": "resolucao-gecex-1012-2026-imposto-exportacao-petroleo",
-      "tag": "novo",
+      "tag": "",
       "ano": 2026,
       "data": "24/12/2026",
       "medida": "Resolução Gecex nº 1.012/2026 — Prorrogação do Imposto de Exportação sobre Petróleo Bruto (12%)",
@@ -107,7 +125,7 @@
     },
     {
       "id": "portaria-sdic-mdic-381-2026-ex-tarifarios-autopecas",
-      "tag": "novo",
+      "tag": "",
       "ano": 2026,
       "data": "24/12/2026",
       "medida": "Portaria SDIC/MDIC nº 381/2026 — Endurecimento de Ex-Tarifários no Regime de Autopeças Não Produzidas",
@@ -120,7 +138,7 @@
     },
     {
       "id": "resolucao-cgsn-199-2026-simples-ibs-cbs",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "23/12/2026",
       "medida": "Resolução CGSN nº 199/2026 — Ajuste e Segregação de IBS e CBS no Simples Nacional",
