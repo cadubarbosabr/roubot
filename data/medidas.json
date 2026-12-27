@@ -5,8 +5,8 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-26T12:00:00-03:00",
-  "ultima_atualizacao_label": "26 de dezembro de 2026, 12h00 (Brasília)",
+  "ultima_atualizacao": "2026-12-27T12:00:00-03:00",
+  "ultima_atualizacao_label": "27 de dezembro de 2026, 12h00 (Brasília)",
   "resumo": {
     "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
     "total_ranking": "50 iniciativas mapeadas",
@@ -19,12 +19,12 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 26/12/2026",
-    "total_brasil": "R$ 4,05 trilhões",
-    "total_brasil_exato": "R$ 4.058.210.450.320,00",
+    "periodo": "01/01/2026 a 27/12/2026",
+    "total_brasil": "R$ 4,06 trilhões",
+    "total_brasil_exato": "R$ 4.061.218.124.446,41",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
     "sp_valor": "R$ 1,518 trilhão",
-    "sp_participacao": "37,41% do Brasil",
+    "sp_participacao": "37,39% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
     "gasto_brasil": "R$ 5,53+ trilhões",
@@ -54,33 +54,38 @@
         "marca": "R$ 4,05 tri",
         "data": "26/12/2026",
         "nota": "Painel supera R$ 4,05 trilhões no pós-Natal rumo a R$ 4,06 tri até o encerramento do exercício"
+      },
+      {
+        "marca": "R$ 4,06 tri",
+        "data": "27/12/2026",
+        "nota": "Painel supera a marca de R$ 4,06 trilhões no domingo pós-Natal, mantendo arrecadação em ritmo recorde rumo ao encerramento do exercício"
       }
     ]
   },
   "destaques": [
     {
       "tag": "atualizado",
-      "data": "26/12/2026",
-      "titulo": "Fazenda afirma que adiamento da Reforma foi \"gesto\" ao setor produtivo e estima postergação de até R$ 11 bilhões",
-      "descricao": "Em entrevista neste sábado (26/12), o secretário-executivo do Ministério da Fazenda, Rogério Ceron, afirmou que a Receita Federal estava tecnicamente pronta para iniciar a cobrança da CBS e do IBS em 1º de janeiro de 2027 e que a prorrogação para 1º de março (Ato Conjunto nº 27) foi um \"gesto\" aos setores econômicos. Ceron calculou que a postergação do cronograma de emissão com campos de CBS/IBS atrasa um volume de arrecadação de até R$ 11 bilhões no 1º bimestre, mas pontuou que a manutenção transitória de PIS/Cofins preserva a estabilidade das metas fiscais de 2027.",
-      "fonte_nome": "Folha de S.Paulo / Ministério da Fazenda",
-      "fonte_url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
-    },
-    {
-      "tag": "atualizado",
-      "data": "26/12/2026",
-      "titulo": "Impostômetro supera R$ 4,05 trilhões no pós-Natal e caminha para R$ 4,06 tri; Gasto Brasil atinge R$ 5,53 tri",
-      "descricao": "Quatro dias após romper pela primeira vez na história a marca de R$ 4 trilhões em tributos pagos pelos brasileiros (em 22/12), o Impostômetro da ACSP/IBPT avança neste sábado (26/12) além de R$ 4,05 trilhões e se aproxima de R$ 4,06 tri, impulsionado por um ritmo médio de arrecadação de mais de R$ 12,5 bilhões por dia em dezembro. O painel Gasto Brasil indica que as despesas públicas consolidadas já superam R$ 5,53 trilhões, com São Paulo respondendo por R$ 1,518 trilhão da arrecadação nacional.",
+      "data": "27/12/2026",
+      "titulo": "Impostômetro supera R$ 4,06 trilhões no pós-Natal; Gasto Brasil alcança R$ 5,53 tri",
+      "descricao": "Cinco dias após romper pela primeira vez na história a marca inédita de R$ 4 trilhões em tributos federais, estaduais e municipais pagos pelos brasileiros em 2026 (às 5h02 de 22/12), o painel da ACSP/IBPT supera neste domingo (27/12) a marca de R$ 4,06 trilhões (exatos R$ 4.061.218.124.446,41), mantendo ritmo superior a R$ 12,5 bilhões/dia em dezembro. Enquanto isso, o painel Gasto Brasil registra despesas públicas de mais de R$ 5,53 trilhões (com R$ 1,59 tri consumidos pela Previdência). São Paulo responde por 37,39% da arrecadação total (R$ 1,518 tri).",
       "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
       "fonte_url": "https://impostometro.com.br/"
     },
     {
+      "tag": "atualizado",
+      "data": "26-27/12/2026",
+      "titulo": "Fazenda detalha conta fiscal do adiamento da Reforma: até R$ 11,3 bilhões postergados e estabilidade com PIS/Cofins",
+      "descricao": "Em balanço e manifestações técnicas repercutidas neste fim de semana (26-27/12), o secretário-executivo do Ministério da Fazenda, Rogério Ceron, e a AGU pontuaram que a prorrogação da emissão de notas fiscais com IBS/CBS para 01/03/2027 (Ato Conjunto RFB/CGIBS nº 27) posterga entre R$ 8,8 bi e R$ 11,3 bilhões na arrecadação direta do novo sistema no 1º bimestre, montante compensado pela continuidade da cobrança de PIS/Cofins e redução de repasses a fundos da reforma.",
+      "fonte_nome": "Folha de S.Paulo / Ministério da Fazenda / Agência Brasil",
+      "fonte_url": "https://www.jornaldocomercio.com/economia/2026/12/1275307-receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.html"
+    },
+    {
       "tag": "novo",
-      "data": "24/12/2026",
-      "titulo": "DOU oficializa prorrogação por 60 dias do Imposto de Exportação de 12% sobre petróleo bruto (Resolução Gecex nº 1.012)",
-      "descricao": "Publicada no Diário Oficial da União de 24/12, a Resolução Gecex nº 1.012/2026 prorroga por mais 60 dias a vigência da alíquota extraordinária de 12% do Imposto de Exportação incidente sobre óleos brutos de petróleo e minerais betuminosos (NCM 2709), com efeitos a partir de 1º de janeiro de 2027. O tributo incide sobre petroleiras e grandes exportadoras de óleo bruto como instrumento de recomposição e sustentação das receitas federais.",
-      "fonte_nome": "Diário Oficial da União / Gecex / InfoMoney",
-      "fonte_url": "https://www.infomoney.com.br/mercados/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-de-exportacoes-de-petroleo/"
+      "data": "26/12/2026",
+      "titulo": "Alerta técnico da ACSP e IBDT: descompasso no abatimento do Imposto Mínimo sobre Altas Rendas (IRPFM) e CSLL",
+      "descricao": "Análise técnica do Conselho de Altos Estudos de Finanças e Tributação (CAEFT) da ACSP e do IBDT apontou descompasso prático na regulamentação da Lei 15.270/2025 para a virada de 2026/2027: o teto de abatimento do Imposto de Renda da Pessoa Física Mínimo (IRPFM) fixado na lei ficou defasado diante do recente aumento da CSLL para financeiras (teto de 40% vs alíquota nominal de 42,5%) e instituições de pagamento (teto de 34% vs 37%), além de distorções na retenção em fonte de 10% sobre parcelas de dividendos acima de R$ 50 mil mensais.",
+      "fonte_nome": "ACSP / Instituto Brasileiro de Direito Tributário (IBDT)",
+      "fonte_url": "https://www.acsp.org.br/publicacao/s/regra-do-desconto-no-imposto-minimo-de-altas-rendas-ficou-desatualizada-para-parte-das-financeiras"
     }
   ],
   "medidas": [
@@ -101,10 +106,10 @@
       "id": "ato-conjunto-rfb-cgibs-27-2026-cronograma-transicao",
       "tag": "atualizado",
       "ano": 2026,
-      "data": "24-26/12/2026",
-      "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 — Cronograma de Transição de CBS/IBS e Esclarecimento da Fazenda sobre Prontidão e R$ 11 Bi",
-      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e comunicado conjunto prorrogando a emissão de notas com campos de CBS e IBS para 1º de março de 2027 (mantendo NFS-e em 01/01) e o creditamento de PIS/Cofins apurado em jan-fev/2027 aproveitável a partir de março. Em 26/12, o secretário-executivo da Fazenda, Rogério Ceron, confirmou que a Receita estava operacionalmente pronta para 01/01 e que o adiamento foi um gesto ao empresariado, postergando até R$ 11 bilhões em arrecadação de CBS no 1º bimestre suprida pela continuidade transitória do PIS/Cofins.",
-      "arrecadacao": "Postergação de até R$ 11 Bi em arrecadação de CBS/IBS no 1º bimestre suprida por PIS/Cofins",
+      "data": "24-27/12/2026",
+      "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 — Cronograma de Transição de CBS/IBS e Esclarecimento da Fazenda sobre Prontidão e R$ 11,3 Bi",
+      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e comunicado conjunto prorrogando a emissão de notas com campos de CBS e IBS para 1º de março de 2027 (mantendo NFS-e em 01/01) e o creditamento de PIS/Cofins apurado em jan-fev/2027 aproveitável a partir de março. Em 26-27/12, o secretário-executivo da Fazenda, Rogério Ceron, e a AGU detalharam que a prorrogação foi um gesto ao empresariado, postergando até R$ 11,3 bilhões em arrecadação de CBS/IBS no 1º bimestre suprida pela continuidade transitória do PIS/Cofins.",
+      "arrecadacao": "Postergação de até R$ 11,3 Bi em arrecadação de CBS/IBS no 1º bimestre suprida por PIS/Cofins",
       "estagio": "vigor",
       "estagio_label": "Em vigor (DOU 23-24/12)",
       "fonte_nome": "Receita Federal / CGIBS / LegisWeb",
@@ -463,16 +468,16 @@
     },
     {
       "id": "lei15270-altas-rendas",
-      "tag": "",
+      "tag": "atualizado",
       "ano": 2025,
-      "data": "Nov/2025",
-      "medida": "Lei 15.270 — Altas rendas e Dividendos",
-      "resumo": "IR mínimo progressivo até 10% (>R$ 600 mil/ano) e retenção de 10% sobre dividendos (>R$ 50 mil/mês por empresa) para compensar isenção até R$ 5 mil.",
+      "data": "Nov/2025 · Dez/2026",
+      "medida": "Lei 15.270 — Altas rendas, Dividendos e Alerta Técnico IRPFM / CSLL",
+      "resumo": "IR mínimo progressivo até 10% (>R$ 600 mil/ano) e retenção de 10% sobre dividendos (>R$ 50 mil/mês por empresa) para compensar isenção até R$ 5 mil. Em dez/2026, ACSP e IBDT alertaram para descompasso no teto do redutor do IRPFM frente à alta da CSLL de financeiras e distorções na retenção em fonte.",
       "arrecadacao": "R$ 25,22 Bi (2026)",
       "estagio": "vigor",
       "estagio_label": "Em vigor",
-      "fonte_nome": "Ministério da Fazenda",
-      "fonte_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/novembro/presidente-sanciona-lei-que-amplia-isencao-do-imposto-de-renda-para-quem-ganha-ate-r-5-mil"
+      "fonte_nome": "Ministério da Fazenda / ACSP",
+      "fonte_url": "https://www.acsp.org.br/publicacao/s/regra-do-desconto-no-imposto-minimo-de-altas-rendas-ficou-desatualizada-para-parte-das-financeiras"
     },
     {
       "id": "mp1303-2025",
