@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-27T12:00:00-03:00",
-  "ultima_atualizacao_label": "27 de dezembro de 2026, 12h00 (Brasília)",
+  "ultima_atualizacao": "2026-12-28T12:00:00-03:00",
+  "ultima_atualizacao_label": "28 de dezembro de 2026, 12h00 (Brasília)",
   "resumo": {
-    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
-    "total_ranking": "50 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, IN RFB 2.356/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
+    "total_ranking": "51 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,11 +19,11 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 27/12/2026",
-    "total_brasil": "R$ 4,06 trilhões",
-    "total_brasil_exato": "R$ 4.061.218.124.446,41",
+    "periodo": "01/01/2026 a 28/12/2026",
+    "total_brasil": "R$ 4,07 trilhões",
+    "total_brasil_exato": "R$ 4.077.041.845.403,78",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,518 trilhão",
+    "sp_valor": "R$ 1,524 trilhão",
     "sp_participacao": "37,39% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
@@ -59,39 +59,57 @@
         "marca": "R$ 4,06 tri",
         "data": "27/12/2026",
         "nota": "Painel supera a marca de R$ 4,06 trilhões no domingo pós-Natal, mantendo arrecadação em ritmo recorde rumo ao encerramento do exercício"
+      },
+      {
+        "marca": "R$ 4,07 tri",
+        "data": "28/12/2026",
+        "nota": "Painel supera a marca de R$ 4,07 trilhões (R$ 4,077 tri) nesta segunda-feira, mantendo arrecadação em ritmo recorde rumo ao encerramento do exercício"
       }
     ]
   },
   "destaques": [
     {
       "tag": "atualizado",
-      "data": "27/12/2026",
-      "titulo": "Impostômetro supera R$ 4,06 trilhões no pós-Natal; Gasto Brasil alcança R$ 5,53 tri",
-      "descricao": "Cinco dias após romper pela primeira vez na história a marca inédita de R$ 4 trilhões em tributos federais, estaduais e municipais pagos pelos brasileiros em 2026 (às 5h02 de 22/12), o painel da ACSP/IBPT supera neste domingo (27/12) a marca de R$ 4,06 trilhões (exatos R$ 4.061.218.124.446,41), mantendo ritmo superior a R$ 12,5 bilhões/dia em dezembro. Enquanto isso, o painel Gasto Brasil registra despesas públicas de mais de R$ 5,53 trilhões (com R$ 1,59 tri consumidos pela Previdência). São Paulo responde por 37,39% da arrecadação total (R$ 1,518 tri).",
+      "data": "28/12/2026",
+      "titulo": "Impostômetro supera R$ 4,07 trilhões nesta segunda-feira; Gasto Brasil passa de R$ 5,53 tri",
+      "descricao": "Nesta segunda-feira (28/12), o Impostômetro da ACSP/IBPT registra a marca histórica de R$ 4,077 trilhões (exatos R$ 4.077.041.845.403,78) pagos em tributos federais, estaduais e municipais desde o início do ano. O ritmo de arrecadação na reta final de dezembro supera R$ 12,5 a R$ 13 bilhões por dia. O estado de São Paulo concentra 37,39% da arrecadação nacional (R$ 1,524 trilhão). Paralelamente, o painel Gasto Brasil aponta despesas públicas consolidadas acima de R$ 5,53 trilhões em 2026.",
       "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
       "fonte_url": "https://impostometro.com.br/"
     },
     {
       "tag": "atualizado",
-      "data": "26-27/12/2026",
-      "titulo": "Fazenda detalha conta fiscal do adiamento da Reforma: até R$ 11,3 bilhões postergados e estabilidade com PIS/Cofins",
-      "descricao": "Em balanço e manifestações técnicas repercutidas neste fim de semana (26-27/12), o secretário-executivo do Ministério da Fazenda, Rogério Ceron, e a AGU pontuaram que a prorrogação da emissão de notas fiscais com IBS/CBS para 01/03/2027 (Ato Conjunto RFB/CGIBS nº 27) posterga entre R$ 8,8 bi e R$ 11,3 bilhões na arrecadação direta do novo sistema no 1º bimestre, montante compensado pela continuidade da cobrança de PIS/Cofins e redução de repasses a fundos da reforma.",
-      "fonte_nome": "Folha de S.Paulo / Ministério da Fazenda / Agência Brasil",
-      "fonte_url": "https://www.jornaldocomercio.com/economia/2026/12/1275307-receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.html"
+      "data": "28/12/2026",
+      "titulo": "RFB e Comitê Gestor do IBS consolidam regras operacionais para o adiamento da Reforma até março/2027",
+      "descricao": "Em comunicado conjunto e orientações consolidadas nesta segunda-feira (28/12), a Receita Federal e o Comitê Gestor do IBS detalharam o regime de transição após o acordo homologado no STF. O destaque de CBS (10,4%) e IBS (0,1%) será obrigatório em janeiro e fevereiro apenas em caráter de teste sem recolhimento, o Programa Nacional de Conformidade Tributária (PNCT) foi estendido até 28/02/2027 sem autuação de erros formais, a vigência de PIS/Cofins pleno segue assegurada (com aproveitamento de créditos na CBS a partir de março) e os layouts da NFe/DANFE foram confirmados.",
+      "fonte_nome": "Receita Federal / CGIBS / Portal Contadores",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
     },
     {
       "tag": "novo",
-      "data": "26/12/2026",
-      "titulo": "Alerta técnico da ACSP e IBDT: descompasso no abatimento do Imposto Mínimo sobre Altas Rendas (IRPFM) e CSLL",
-      "descricao": "Análise técnica do Conselho de Altos Estudos de Finanças e Tributação (CAEFT) da ACSP e do IBDT apontou descompasso prático na regulamentação da Lei 15.270/2025 para a virada de 2026/2027: o teto de abatimento do Imposto de Renda da Pessoa Física Mínimo (IRPFM) fixado na lei ficou defasado diante do recente aumento da CSLL para financeiras (teto de 40% vs alíquota nominal de 42,5%) e instituições de pagamento (teto de 34% vs 37%), além de distorções na retenção em fonte de 10% sobre parcelas de dividendos acima de R$ 50 mil mensais.",
-      "fonte_nome": "ACSP / Instituto Brasileiro de Direito Tributário (IBDT)",
-      "fonte_url": "https://www.acsp.org.br/publicacao/s/regra-do-desconto-no-imposto-minimo-de-altas-rendas-ficou-desatualizada-para-parte-das-financeiras"
+      "data": "28/12/2026",
+      "titulo": "Receita consolida novo marco de retenção na fonte de IRRF e CSLL para 2027 (IN RFB nº 2.356/2026)",
+      "descricao": "A Receita Federal publicou as diretrizes completas da Instrução Normativa RFB nº 2.356/2026, que unifica em 147 artigos as normas de retenção na fonte de Imposto de Renda e CSLL sobre serviços e fornecimentos corporativos. A norma disciplina a extinção da antiga retenção conjunta de 4,65% (PIS/Cofins/CSLL) decorrente da reforma tributária, isolando a CSLL na fonte com alíquota de 1% (código DARF 5987) e reforçando exigências de retenção de IRRF (1% a 1,5%) para prestadores de serviços, preparando os sistemas contábeis para o exercício de 2027.",
+      "fonte_nome": "Diário Oficial da União / Receita Federal",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-consolida-as-regras-para-retencoes-na-fonte-a-partir-de-2027"
     }
   ],
   "medidas": [
     {
-      "id": "lc-242-2026-transporte-aereo-reciclaveis-cbs",
+      "id": "in-rfb-2356-2026-consolidacao-retencao-irrf-csll",
       "tag": "novo",
+      "ano": 2026,
+      "data": "16/12/2026",
+      "medida": "Instrução Normativa RFB nº 2.356/2026 — Novo Marco de Retenção na Fonte de IRRF e CSLL",
+      "resumo": "Consolida e reformula em 147 artigos as normas de retenção na fonte de IRPJ/IRRF e CSLL incidentes sobre pagamentos na prestação de bens e serviços por pessoas jurídicas a órgãos públicos e empresas privadas. Prepara a transição da Reforma Tributária com a extinção gradual da retenção agregada de 4,65% (PIS/Cofins/CSLL) e fixação de retenção isolada de CSLL a 1% (código DARF 5987) e IRRF de 1% a 1,5%, além de novas exigências de conformidade cadastral e retenções setoriais.",
+      "arrecadacao": "Regulamentação de retenção na fonte / garantia de arrecadação de CSLL e IRPJ",
+      "estagio": "vigor",
+      "estagio_label": "Publicada no DOU (Efeitos 2027)",
+      "fonte_nome": "Receita Federal / Diário Oficial da União",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-consolida-as-regras-para-retencoes-na-fonte-a-partir-de-2027"
+    },
+    {
+      "id": "lc-242-2026-transporte-aereo-reciclaveis-cbs",
+      "tag": "",
       "ano": 2026,
       "data": "18/12/2026",
       "medida": "Lei Complementar nº 242/2026 — Regras de IBS/CBS no Transporte Aéreo e Créditos para Reciclagem",
@@ -106,9 +124,9 @@
       "id": "ato-conjunto-rfb-cgibs-27-2026-cronograma-transicao",
       "tag": "atualizado",
       "ano": 2026,
-      "data": "24-27/12/2026",
-      "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 — Cronograma de Transição de CBS/IBS e Esclarecimento da Fazenda sobre Prontidão e R$ 11,3 Bi",
-      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e comunicado conjunto prorrogando a emissão de notas com campos de CBS e IBS para 1º de março de 2027 (mantendo NFS-e em 01/01) e o creditamento de PIS/Cofins apurado em jan-fev/2027 aproveitável a partir de março. Em 26-27/12, o secretário-executivo da Fazenda, Rogério Ceron, e a AGU detalharam que a prorrogação foi um gesto ao empresariado, postergando até R$ 11,3 bilhões em arrecadação de CBS/IBS no 1º bimestre suprida pela continuidade transitória do PIS/Cofins.",
+      "data": "24-28/12/2026",
+      "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 e Comunicado RFB/CGIBS — Transição da CBS/IBS e Esclarecimento de R$ 11,3 Bi",
+      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e orientações conjuntas detalhadas em 28/12/2026 após homologação no STF: a cobrança de CBS e IBS passa para 01/03/2027, mas o destaque nas notas é mantido em teste em janeiro e fevereiro (CBS de 10,4% e IBS de 0,1%), o Programa de Conformidade (PNCT) vigora sem multas até 28/02, os créditos de PIS/Cofins de jan-fev serão aproveitados na CBS a partir de março e as importações seguem sob PIS/Cofins. A Fazenda estima até R$ 11,3 bilhões postergados no 1º bimestre supridos pelo PIS/Cofins.",
       "arrecadacao": "Postergação de até R$ 11,3 Bi em arrecadação de CBS/IBS no 1º bimestre suprida por PIS/Cofins",
       "estagio": "vigor",
       "estagio_label": "Em vigor (DOU 23-24/12)",
@@ -117,11 +135,11 @@
     },
     {
       "id": "resolucao-gecex-1012-2026-imposto-exportacao-petroleo",
-      "tag": "",
+      "tag": "atualizado",
       "ano": 2026,
-      "data": "24/12/2026",
+      "data": "24-28/12/2026",
       "medida": "Resolução Gecex nº 1.012/2026 — Prorrogação do Imposto de Exportação sobre Petróleo Bruto (12%)",
-      "resumo": "O Comitê-Executivo de Gestão da Camex/MDIC oficializou no DOU de 24/12 a prorrogação por 60 dias da vigência da alíquota extraordinária de 12% do Imposto de Exportação incidente sobre óleos brutos de petróleo e minerais betuminosos (posição NCM 2709), com efeitos a partir de 1º de janeiro de 2027, garantindo receitas tributárias sobre exportadoras de óleo bruto.",
+      "resumo": "O Comitê-Executivo de Gestão da Camex/MDIC oficializou no DOU e detalhou a prorrogação por 60 dias (estendendo efeitos até início de março de 2027) da vigência da alíquota extraordinária de 12% do Imposto de Exportação incidente sobre óleos brutos de petróleo e minerais betuminosos (posição NCM 2709), assegurando arrecadação contínua sobre as exportadoras do setor de óleo e gás.",
       "arrecadacao": "R$ 2,5 Bi a R$ 4,8 Bi (estimativa no período prorrogado)",
       "estagio": "vigor",
       "estagio_label": "Em vigor (DOU 24/12)",
@@ -468,7 +486,7 @@
     },
     {
       "id": "lei15270-altas-rendas",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2025,
       "data": "Nov/2025 · Dez/2026",
       "medida": "Lei 15.270 — Altas rendas, Dividendos e Alerta Técnico IRPFM / CSLL",
