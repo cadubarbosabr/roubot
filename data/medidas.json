@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-28T12:00:00-03:00",
-  "ultima_atualizacao_label": "28 de dezembro de 2026, 12h00 (Brasília)",
+  "ultima_atualizacao": "2026-12-29T12:00:00-03:00",
+  "ultima_atualizacao_label": "29 de dezembro de 2026, 12h00 (Brasília)",
   "resumo": {
-    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, IN RFB 2.356/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
-    "total_ranking": "51 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, IN RFB 2.356/2026, Sol. Cosit 232/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
+    "total_ranking": "52 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,16 +19,16 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 28/12/2026",
-    "total_brasil": "R$ 4,07 trilhões",
-    "total_brasil_exato": "R$ 4.077.041.845.403,78",
+    "periodo": "01/01/2026 a 29/12/2026",
+    "total_brasil": "R$ 4,08 trilhões",
+    "total_brasil_exato": "R$ 4.089.412.305.819,12",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,524 trilhão",
-    "sp_participacao": "37,39% do Brasil",
+    "sp_valor": "R$ 1,529 trilhão",
+    "sp_participacao": "37,40% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
-    "gasto_brasil": "R$ 5,53+ trilhões",
-    "gasto_brasil_detalhe": "Despesas públicas em 2026 ultrapassam R$ 5,53 trilhões (Gasto Brasil · ACSP/CACB), puxadas por R$ 2,6 tri do governo federal (R$ 1,59 tri consumidos pela Previdência até meados de dezembro). Média de arrecadação em dezembro supera R$ 12,5 bilhões por dia.",
+    "gasto_brasil": "R$ 5,54+ trilhões",
+    "gasto_brasil_detalhe": "Despesas públicas em 2026 ultrapassam R$ 5,54 trilhões (Gasto Brasil · ACSP/CACB), puxadas por R$ 2,6 tri do governo federal (R$ 1,59 tri consumidos pela Previdência até meados de dezembro). Média de arrecadação em dezembro supera R$ 12,5 bilhões por dia.",
     "marcos_2026": [
       {
         "marca": "R$ 1 tri",
@@ -64,39 +64,57 @@
         "marca": "R$ 4,07 tri",
         "data": "28/12/2026",
         "nota": "Painel supera a marca de R$ 4,07 trilhões (R$ 4,077 tri) nesta segunda-feira, mantendo arrecadação em ritmo recorde rumo ao encerramento do exercício"
+      },
+      {
+        "marca": "R$ 4,08 tri",
+        "data": "29/12/2026",
+        "nota": "Painel supera a marca de R$ 4,08 trilhões (R$ 4,089 tri) nesta terça-feira, mantendo arrecadação em ritmo recorde rumo a R$ 4,11 tri no encerramento de 2026"
       }
     ]
   },
   "destaques": [
     {
       "tag": "atualizado",
-      "data": "28/12/2026",
-      "titulo": "Impostômetro supera R$ 4,07 trilhões nesta segunda-feira; Gasto Brasil passa de R$ 5,53 tri",
-      "descricao": "Nesta segunda-feira (28/12), o Impostômetro da ACSP/IBPT registra a marca histórica de R$ 4,077 trilhões (exatos R$ 4.077.041.845.403,78) pagos em tributos federais, estaduais e municipais desde o início do ano. O ritmo de arrecadação na reta final de dezembro supera R$ 12,5 a R$ 13 bilhões por dia. O estado de São Paulo concentra 37,39% da arrecadação nacional (R$ 1,524 trilhão). Paralelamente, o painel Gasto Brasil aponta despesas públicas consolidadas acima de R$ 5,53 trilhões em 2026.",
+      "data": "29/12/2026",
+      "titulo": "Impostômetro supera R$ 4,08 trilhões nesta terça-feira; Gasto Brasil passa de R$ 5,54 tri",
+      "descricao": "Nesta terça-feira (29/12), o Impostômetro da ACSP/IBPT registra a marca histórica de R$ 4,089 trilhões (exatos R$ 4.089.412.305.819,12) pagos em tributos federais, estaduais e municipais em 2026. O ritmo de arrecadação no fim de ano supera R$ 12,5 bilhões por dia. São Paulo responde por 37,40% da arrecadação nacional (R$ 1,529 trilhão). Paralelamente, o painel Gasto Brasil aponta despesas públicas consolidadas acima de R$ 5,54 trilhões em 2026.",
       "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
       "fonte_url": "https://impostometro.com.br/"
     },
     {
-      "tag": "atualizado",
-      "data": "28/12/2026",
-      "titulo": "RFB e Comitê Gestor do IBS consolidam regras operacionais para o adiamento da Reforma até março/2027",
-      "descricao": "Em comunicado conjunto e orientações consolidadas nesta segunda-feira (28/12), a Receita Federal e o Comitê Gestor do IBS detalharam o regime de transição após o acordo homologado no STF. O destaque de CBS (10,4%) e IBS (0,1%) será obrigatório em janeiro e fevereiro apenas em caráter de teste sem recolhimento, o Programa Nacional de Conformidade Tributária (PNCT) foi estendido até 28/02/2027 sem autuação de erros formais, a vigência de PIS/Cofins pleno segue assegurada (com aproveitamento de créditos na CBS a partir de março) e os layouts da NFe/DANFE foram confirmados.",
-      "fonte_nome": "Receita Federal / CGIBS / Portal Contadores",
-      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+      "tag": "novo",
+      "data": "29/12/2026",
+      "titulo": "Receita revoga isenção histórica de Imposto de Importação para rádio e TV (Cosit 232/2026)",
+      "descricao": "A Coordenação-Geral de Tributação da Receita Federal publicou no DOU de 29/12/2026 a Solução de Consulta Cosit nº 232/2026, fixando entendimento vinculante de que a isenção de Imposto de Importação prevista no Decreto-Lei nº 1.293/1973 para empresas de radiodifusão e televisão encontra-se revogada por não ter sido confirmada por lei específica pós-CF/88 (art. 41 do ADCT e art. 150, § 6º da CF). A decisão restabelece a cobrança alfandegária integral sobre equipamentos do setor.",
+      "fonte_nome": "Diário Oficial da União / Contadores.cnt.br",
+      "fonte_url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/29/receita-federal-entende-que-isencao-do-imposto-de-importacao-concedida-as-emissoras-de-radio-e-televisao-foi-revogada.html"
     },
     {
-      "tag": "novo",
-      "data": "28/12/2026",
-      "titulo": "Receita consolida novo marco de retenção na fonte de IRRF e CSLL para 2027 (IN RFB nº 2.356/2026)",
-      "descricao": "A Receita Federal publicou as diretrizes completas da Instrução Normativa RFB nº 2.356/2026, que unifica em 147 artigos as normas de retenção na fonte de Imposto de Renda e CSLL sobre serviços e fornecimentos corporativos. A norma disciplina a extinção da antiga retenção conjunta de 4,65% (PIS/Cofins/CSLL) decorrente da reforma tributária, isolando a CSLL na fonte com alíquota de 1% (código DARF 5987) e reforçando exigências de retenção de IRRF (1% a 1,5%) para prestadores de serviços, preparando os sistemas contábeis para o exercício de 2027.",
-      "fonte_nome": "Diário Oficial da União / Receita Federal",
-      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-consolida-as-regras-para-retencoes-na-fonte-a-partir-de-2027"
+      "tag": "atualizado",
+      "data": "29/12/2026",
+      "titulo": "Reta final para investimentos isentos e início da tributação de LCI/LCA em janeiro (Lei 15.588/2026)",
+      "descricao": "Investidores correm para aplicar em LCIs, LCAs, CRIs, CRAs e FIIs até 30/12 para assegurar isenção perpétua de IR. A partir de 1º de janeiro de 2027, passa a valer a nova alíquota de 5% de IRRF sobre papéis emitidos a partir da virada do ano, nos termos da Lei 15.588/2026 do pacote fiscal, com impacto previsto de R$ 2,5 bilhões na LOA 2027. O mercado também ajusta sistemas para a nova Cide-Digital (5%) e CSLL bancária de 25%.",
+      "fonte_nome": "BPMoney / InfoMoney / Estadão",
+      "fonte_url": "https://bpmoney.com.br/noticias/investidor-tem-ate-amanha-para-comprar-lci-e-lca-sem-ir/"
     }
   ],
   "medidas": [
     {
-      "id": "in-rfb-2356-2026-consolidacao-retencao-irrf-csll",
+      "id": "solucao-consulta-cosit-232-2026-ii-radiodifusao",
       "tag": "novo",
+      "ano": 2026,
+      "data": "29/12/2026",
+      "medida": "Solução de Consulta Cosit nº 232/2026 — Fim da Isenção do Imposto de Importação para Rádio e TV",
+      "resumo": "A Coordenação-Geral de Tributação da Receita Federal (Cosit) publicou no DOU de 29/12/2026 entendimento vinculante fixando que a isenção histórica do Imposto sobre a Importação (II) concedida às empresas de radiodifusão e televisão pelo Decreto-Lei nº 1.293/1973 está revogada por ausência de confirmação por lei ordinária específica após a Constituição de 1988 (art. 41 do ADCT e art. 150, § 6º da CF). A decisão restabelece a incidência integral do II sobre compras internacionais de equipamentos técnicos, transmissores e antenas de telecomunicação.",
+      "arrecadacao": "Revogação de benefício fiscal / arrecadação alfandegária sobre equipamentos de mídia",
+      "estagio": "vigor",
+      "estagio_label": "Publicada no DOU (Efeitos Imediatos)",
+      "fonte_nome": "Diário Oficial da União / Contadores.cnt.br",
+      "fonte_url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/29/receita-federal-entende-que-isencao-do-imposto-de-importacao-concedida-as-emissoras-de-radio-e-televisao-foi-revogada.html"
+    },
+    {
+      "id": "in-rfb-2356-2026-consolidacao-retencao-irrf-csll",
+      "tag": "atualizado",
       "ano": 2026,
       "data": "16/12/2026",
       "medida": "Instrução Normativa RFB nº 2.356/2026 — Novo Marco de Retenção na Fonte de IRRF e CSLL",
@@ -124,9 +142,9 @@
       "id": "ato-conjunto-rfb-cgibs-27-2026-cronograma-transicao",
       "tag": "atualizado",
       "ano": 2026,
-      "data": "24-28/12/2026",
+      "data": "24-29/12/2026",
       "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 e Comunicado RFB/CGIBS — Transição da CBS/IBS e Esclarecimento de R$ 11,3 Bi",
-      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e orientações conjuntas detalhadas em 28/12/2026 após homologação no STF: a cobrança de CBS e IBS passa para 01/03/2027, mas o destaque nas notas é mantido em teste em janeiro e fevereiro (CBS de 10,4% e IBS de 0,1%), o Programa de Conformidade (PNCT) vigora sem multas até 28/02, os créditos de PIS/Cofins de jan-fev serão aproveitados na CBS a partir de março e as importações seguem sob PIS/Cofins. A Fazenda estima até R$ 11,3 bilhões postergados no 1º bimestre supridos pelo PIS/Cofins.",
+      "resumo": "A Receita Federal e o Comitê Gestor publicaram o Ato Conjunto RFB/CGIBS nº 27/2026 e orientações conjuntas complementares em 29/12/2026 após homologação no STF: a cobrança de CBS e IBS passa para 01/03/2027, mantendo-se a emissão em teste em jan e fev (CBS de 10,4% e IBS de 0,1%), o PNCT sem multas até 28/02, a apropriação dos créditos de PIS/Cofins do 1º bimestre na CBS a partir de março e importações sob PIS/Cofins até 28/02. A Fazenda estima até R$ 11,3 bilhões postergados no 1º bimestre supridos pelo PIS/Cofins.",
       "arrecadacao": "Postergação de até R$ 11,3 Bi em arrecadação de CBS/IBS no 1º bimestre suprida por PIS/Cofins",
       "estagio": "vigor",
       "estagio_label": "Em vigor (DOU 23-24/12)",
@@ -135,7 +153,7 @@
     },
     {
       "id": "resolucao-gecex-1012-2026-imposto-exportacao-petroleo",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "24-28/12/2026",
       "medida": "Resolução Gecex nº 1.012/2026 — Prorrogação do Imposto de Exportação sobre Petróleo Bruto (12%)",
@@ -317,11 +335,11 @@
     },
     {
       "id": "pl6155-ir-lci-lca-fii",
-      "tag": "",
+      "tag": "atualizado",
       "ano": 2026,
-      "data": "16/12/2026",
+      "data": "16-29/12/2026",
       "medida": "Lei 15.588/2026 (PL 6.155) — IR em LCIs, LCAs, CRIs, CRAs e FIIs",
-      "resumo": "5% de IRRF sobre rendimentos de novos papéis (LCI, LCA, CRI, CRA, LIG) emitidos a partir de 2027 e aplicações de FIIs/Fiagro (mantida isenção aos emitidos até 31/12/2026 e distribuídos a pessoas físicas). Sancionada e publicada no DOU em 16/12/2026.",
+      "resumo": "5% de IRRF sobre rendimentos de novos papéis (LCI, LCA, CRI, CRA, LIG) emitidos a partir de 2027 e aplicações de FIIs/Fiagro (mantida isenção aos emitidos até 31/12/2026 e distribuídos a pessoas físicas). Sancionada na Lei 15.588/2026 em 16/12/2026, com investidores acelerando aplicações isentas até a véspera da virada do ano.",
       "arrecadacao": "R$ 2,5 Bi (2027, CMO)",
       "estagio": "vigor",
       "estagio_label": "Sancionada (Lei 15.588)",
