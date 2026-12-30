@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-29T12:00:00-03:00",
-  "ultima_atualizacao_label": "29 de dezembro de 2026, 12h00 (Brasília)",
+  "ultima_atualizacao": "2026-12-30T12:00:00-03:00",
+  "ultima_atualizacao_label": "30 de dezembro de 2026, 12h00 (Brasília)",
   "resumo": {
-    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Lei 15.588/2026 sancionada, LC 242/2026, IN RFB 2.356/2026, Sol. Cosit 232/2026, LOA 2027 aprovada, Res. Gecex 1.012/2026 e cronograma de transição da RFB",
-    "total_ranking": "52 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Leis 15.588/2026 e 15.616/2026 sancionadas, LC 242/2026, Atos RFB/CGIBS 27 e 29/2026, IN RFB 2.356/2026 e Sol. Cosit 232/2026",
+    "total_ranking": "54 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,16 +19,16 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 29/12/2026",
-    "total_brasil": "R$ 4,08 trilhões",
-    "total_brasil_exato": "R$ 4.089.412.305.819,12",
+    "periodo": "01/01/2026 a 30/12/2026",
+    "total_brasil": "R$ 4,10 trilhões",
+    "total_brasil_exato": "R$ 4.102.854.192.408,35",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,529 trilhão",
+    "sp_valor": "R$ 1,534 trilhão",
     "sp_participacao": "37,40% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
-    "gasto_brasil": "R$ 5,54+ trilhões",
-    "gasto_brasil_detalhe": "Despesas públicas em 2026 ultrapassam R$ 5,54 trilhões (Gasto Brasil · ACSP/CACB), puxadas por R$ 2,6 tri do governo federal (R$ 1,59 tri consumidos pela Previdência até meados de dezembro). Média de arrecadação em dezembro supera R$ 12,5 bilhões por dia.",
+    "gasto_brasil": "R$ 5,55+ trilhões",
+    "gasto_brasil_detalhe": "Despesas públicas consolidadas em 2026 superam R$ 5,55 trilhões (Gasto Brasil · ACSP/CACB), com o governo federal respondendo por mais de R$ 2,6 trilhões (destaque para a Previdência consumindo mais de R$ 1,6 tri). Ritmo de arrecadação em dezembro mantém média superior a R$ 12,5 a R$ 13 bilhões por dia.",
     "marcos_2026": [
       {
         "marca": "R$ 1 tri",
@@ -69,39 +69,70 @@
         "marca": "R$ 4,08 tri",
         "data": "29/12/2026",
         "nota": "Painel supera a marca de R$ 4,08 trilhões (R$ 4,089 tri) nesta terça-feira, mantendo arrecadação em ritmo recorde rumo a R$ 4,11 tri no encerramento de 2026"
+      },
+      {
+        "marca": "R$ 4,10 tri",
+        "data": "30/12/2026",
+        "nota": "Painel supera a marca histórica de R$ 4,10 trilhões (R$ 4,102 tri) nesta quarta-feira, consolidando arrecadação recorde a um dia do encerramento de 2026"
       }
     ]
   },
   "destaques": [
     {
-      "tag": "atualizado",
-      "data": "29/12/2026",
-      "titulo": "Impostômetro supera R$ 4,08 trilhões nesta terça-feira; Gasto Brasil passa de R$ 5,54 tri",
-      "descricao": "Nesta terça-feira (29/12), o Impostômetro da ACSP/IBPT registra a marca histórica de R$ 4,089 trilhões (exatos R$ 4.089.412.305.819,12) pagos em tributos federais, estaduais e municipais em 2026. O ritmo de arrecadação no fim de ano supera R$ 12,5 bilhões por dia. São Paulo responde por 37,40% da arrecadação nacional (R$ 1,529 trilhão). Paralelamente, o painel Gasto Brasil aponta despesas públicas consolidadas acima de R$ 5,54 trilhões em 2026.",
-      "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
-      "fonte_url": "https://impostometro.com.br/"
+      "tag": "novo",
+      "data": "30/12/2026",
+      "titulo": "Sancionada a Lei nº 15.616/2026: regulação do streaming cria nova Condecine de até 3% sobre receita bruta",
+      "descricao": "O presidente Lula sancionou com vetos a Lei nº 15.616/2026, publicada no DOU de 30/12/2026, instituindo o marco regulatório de serviços de vídeo sob demanda (VoD) e plataformas audiovisuais. A nova lei cria modalidade da Condecine com alíquota progressiva de até 3% sobre a receita bruta anual (incluindo publicidade) para serviços com faturamento acima de R$ 96 milhões e de até 0,8% para plataformas de compartilhamento de vídeo superiores a R$ 350 milhões, gerando estimativa de R$ 300 milhões a R$ 600 milhões anuais para o Fundo Setorial do Audiovisual (FSA).",
+      "fonte_nome": "Diário Oficial da União / Planalto / MinC",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm"
     },
     {
       "tag": "novo",
-      "data": "29/12/2026",
-      "titulo": "Receita revoga isenção histórica de Imposto de Importação para rádio e TV (Cosit 232/2026)",
-      "descricao": "A Coordenação-Geral de Tributação da Receita Federal publicou no DOU de 29/12/2026 a Solução de Consulta Cosit nº 232/2026, fixando entendimento vinculante de que a isenção de Imposto de Importação prevista no Decreto-Lei nº 1.293/1973 para empresas de radiodifusão e televisão encontra-se revogada por não ter sido confirmada por lei específica pós-CF/88 (art. 41 do ADCT e art. 150, § 6º da CF). A decisão restabelece a cobrança alfandegária integral sobre equipamentos do setor.",
-      "fonte_nome": "Diário Oficial da União / Contadores.cnt.br",
-      "fonte_url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/29/receita-federal-entende-que-isencao-do-imposto-de-importacao-concedida-as-emissoras-de-radio-e-televisao-foi-revogada.html"
+      "data": "30/12/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 29/2026 fixa alíquotas oficiais de CBS (10,5%) e IBS (0,10%) para 2027",
+      "descricao": "A Receita Federal e o Comitê Gestor do IBS publicaram no DOU de 30/12/2026 o Ato Conjunto RFB/CGIBS nº 29/2026, definindo formalmente as alíquotas oficiais aplicáveis no ano-calendário de 2027: alíquota de referência da CBS em 10,5% e do IBS agregado em 0,10% (0,05% estadual e 0,05% municipal). O ato disciplina ainda critérios de arredondamento e reduções de alíquotas em 60% e 100% para regimes diferenciados, estabelecendo a base tarifária para o início da transição da Reforma Tributária.",
+      "fonte_nome": "Diário Oficial da União / RFB / CGIBS",
+      "fonte_url": "https://www.legisweb.com.br/legislacao/?id=507155"
     },
     {
       "tag": "atualizado",
-      "data": "29/12/2026",
-      "titulo": "Reta final para investimentos isentos e início da tributação de LCI/LCA em janeiro (Lei 15.588/2026)",
-      "descricao": "Investidores correm para aplicar em LCIs, LCAs, CRIs, CRAs e FIIs até 30/12 para assegurar isenção perpétua de IR. A partir de 1º de janeiro de 2027, passa a valer a nova alíquota de 5% de IRRF sobre papéis emitidos a partir da virada do ano, nos termos da Lei 15.588/2026 do pacote fiscal, com impacto previsto de R$ 2,5 bilhões na LOA 2027. O mercado também ajusta sistemas para a nova Cide-Digital (5%) e CSLL bancária de 25%.",
-      "fonte_nome": "BPMoney / InfoMoney / Estadão",
-      "fonte_url": "https://bpmoney.com.br/noticias/investidor-tem-ate-amanha-para-comprar-lci-e-lca-sem-ir/"
+      "data": "30/12/2026",
+      "titulo": "Impostômetro supera R$ 4,10 trilhões nesta quarta-feira; Gasto Brasil alcança R$ 5,55 tri",
+      "descricao": "Nesta quarta-feira (30/12), o Impostômetro da ACSP/IBPT registra a marca histórica de R$ 4,102 trilhões (exatos R$ 4.102.854.192.408,35) pagos em tributos federais, estaduais e municipais em 2026. A arrecadação no final de ano mantém ritmo acima de R$ 13 bilhões por dia, com São Paulo respondendo por 37,40% (R$ 1,534 trilhão). Paralelamente, o painel Gasto Brasil aponta despesas consolidadas acima de R$ 5,55 trilhões.",
+      "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
+      "fonte_url": "https://impostometro.com.br/"
     }
   ],
   "medidas": [
     {
-      "id": "solucao-consulta-cosit-232-2026-ii-radiodifusao",
+      "id": "lei-15616-2026-condecine-streaming-vod",
       "tag": "novo",
+      "ano": 2026,
+      "data": "30/12/2026",
+      "medida": "Lei nº 15.616/2026 — Marco Legal do Streaming e Nova Condecine VoD (Vídeo sob Demanda)",
+      "resumo": "Sancionada com vetos pelo presidente Lula e publicada no DOU de 30/12/2026, a Lei nº 15.616/2026 regulamenta os serviços de vídeo sob demanda (VoD) e plataformas de compartilhamento de conteúdos audiovisuais no Brasil, instituindo nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). A cobrança prevê alíquota progressiva de até 3% sobre a receita bruta anual (incluindo receitas de publicidade) para plataformas de VoD com faturamento superior a R$ 96 milhões, e de até 0,8% para provedores de compartilhamento com receita acima de R$ 350 milhões, além de fixar cotas progressivas de até 10% para catálogo de obras brasileiras.",
+      "arrecadacao": "R$ 300 Mi a R$ 600 Mi/ano (estimativa de arrecadação setorial direcionada ao FSA)",
+      "estagio": "vigor",
+      "estagio_label": "Sancionada (DOU 30/12)",
+      "fonte_nome": "Diário Oficial da União / Planalto / MinC",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm"
+    },
+    {
+      "id": "ato-conjunto-rfb-cgibs-29-2026-aliquotas-2027",
+      "tag": "novo",
+      "ano": 2026,
+      "data": "30/12/2026",
+      "medida": "Ato Conjunto RFB/CGIBS nº 29/2026 — Fixação das Alíquotas Oficiais de CBS e IBS para 2027",
+      "resumo": "Publicado pela Receita Federal e pelo Comitê Gestor do IBS no DOU de 30/12/2026, o ato define as alíquotas oficiais dos novos tributos para os fatos geradores de 2027: alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) fixada em 10,5% e do Imposto sobre Bens e Serviços (IBS) em 0,10% (0,05% estadual e 0,05% municipal). O ato disciplina ainda as regras de arredondamento e reduções de alíquota (60% e 100%) para regimes diferenciados, estabelecendo a base tarifária para o início da transição da Reforma Tributária do Consumo.",
+      "arrecadacao": "Definição de alíquotas oficiais da Reforma Tributária (CBS 10,5% e IBS 0,1%) para 2027",
+      "estagio": "vigor",
+      "estagio_label": "Publicado no DOU (Efeitos 2027)",
+      "fonte_nome": "Diário Oficial da União / RFB / CGIBS",
+      "fonte_url": "https://www.legisweb.com.br/legislacao/?id=507155"
+    },
+    {
+      "id": "solucao-consulta-cosit-232-2026-ii-radiodifusao",
+      "tag": "atualizado",
       "ano": 2026,
       "data": "29/12/2026",
       "medida": "Solução de Consulta Cosit nº 232/2026 — Fim da Isenção do Imposto de Importação para Rádio e TV",
@@ -114,7 +145,7 @@
     },
     {
       "id": "in-rfb-2356-2026-consolidacao-retencao-irrf-csll",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "16/12/2026",
       "medida": "Instrução Normativa RFB nº 2.356/2026 — Novo Marco de Retenção na Fonte de IRRF e CSLL",
@@ -140,7 +171,7 @@
     },
     {
       "id": "ato-conjunto-rfb-cgibs-27-2026-cronograma-transicao",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "24-29/12/2026",
       "medida": "Ato Conjunto RFB/CGIBS nº 27/2026 e Comunicado RFB/CGIBS — Transição da CBS/IBS e Esclarecimento de R$ 11,3 Bi",
@@ -337,9 +368,9 @@
       "id": "pl6155-ir-lci-lca-fii",
       "tag": "atualizado",
       "ano": 2026,
-      "data": "16-29/12/2026",
+      "data": "16-30/12/2026",
       "medida": "Lei 15.588/2026 (PL 6.155) — IR em LCIs, LCAs, CRIs, CRAs e FIIs",
-      "resumo": "5% de IRRF sobre rendimentos de novos papéis (LCI, LCA, CRI, CRA, LIG) emitidos a partir de 2027 e aplicações de FIIs/Fiagro (mantida isenção aos emitidos até 31/12/2026 e distribuídos a pessoas físicas). Sancionada na Lei 15.588/2026 em 16/12/2026, com investidores acelerando aplicações isentas até a véspera da virada do ano.",
+      "resumo": "5% de IRRF sobre rendimentos de novos papéis (LCI, LCA, CRI, CRA, LIG) emitidos a partir de 2027 e aplicações de FIIs/Fiagro (mantida isenção aos emitidos até 31/12/2026 e distribuídos a pessoas físicas). Sancionada na Lei 15.588/2026 em 16/12/2026, com encerramento das aplicações sob regime de isenção integral no último dia útil do ano fiscal (30/12/2026).",
       "arrecadacao": "R$ 2,5 Bi (2027, CMO)",
       "estagio": "vigor",
       "estagio_label": "Sancionada (Lei 15.588)",
