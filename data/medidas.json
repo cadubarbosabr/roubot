@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2026-12-30T12:00:00-03:00",
-  "ultima_atualizacao_label": "30 de dezembro de 2026, 12h00 (Brasília)",
+  "ultima_atualizacao": "2026-12-31T12:00:00-03:00",
+  "ultima_atualizacao_label": "31 de dezembro de 2026, 12h00 (Brasília)",
   "resumo": {
-    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Leis 15.588/2026 e 15.616/2026 sancionadas, LC 242/2026, Atos RFB/CGIBS 27 e 29/2026, IN RFB 2.356/2026 e Sol. Cosit 232/2026",
-    "total_ranking": "54 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Leis 15.588/2026 e 15.616/2026 sancionadas, Decreto 13.226/2026, Res. CGSN 200/2026, LC 242/2026, Atos RFB/CGIBS 27, 29 e 30/2026, IN RFB 2.356/2026 e Sol. Cosit 232/2026",
+    "total_ranking": "57 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,16 +19,16 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2026 a 30/12/2026",
-    "total_brasil": "R$ 4,10 trilhões",
-    "total_brasil_exato": "R$ 4.102.854.192.408,35",
+    "periodo": "01/01/2026 a 31/12/2026",
+    "total_brasil": "R$ 4,11 trilhões",
+    "total_brasil_exato": "R$ 4.115.420.318.590,12",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 1,534 trilhão",
-    "sp_participacao": "37,40% do Brasil",
+    "sp_valor": "R$ 1,539 trilhão",
+    "sp_participacao": "37,39% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
-    "gasto_brasil": "R$ 5,55+ trilhões",
-    "gasto_brasil_detalhe": "Despesas públicas consolidadas em 2026 superam R$ 5,55 trilhões (Gasto Brasil · ACSP/CACB), com o governo federal respondendo por mais de R$ 2,6 trilhões (destaque para a Previdência consumindo mais de R$ 1,6 tri). Ritmo de arrecadação em dezembro mantém média superior a R$ 12,5 a R$ 13 bilhões por dia.",
+    "gasto_brasil": "R$ 5,56+ trilhões",
+    "gasto_brasil_detalhe": "Despesas públicas consolidadas em 2026 encerram o ano superando R$ 5,56 trilhões (Gasto Brasil · ACSP/CACB), com o governo federal respondendo por mais de R$ 2,6 trilhões (destaque para a Previdência consumindo mais de R$ 1,6 tri). O Brasil encerra o exercício de 2026 rompendo pela 1ª vez na história republicana a marca de R$ 4,11 trilhões pagos em tributos consolidados.",
     "marcos_2026": [
       {
         "marca": "R$ 1 tri",
@@ -74,39 +74,83 @@
         "marca": "R$ 4,10 tri",
         "data": "30/12/2026",
         "nota": "Painel supera a marca histórica de R$ 4,10 trilhões (R$ 4,102 tri) nesta quarta-feira, consolidando arrecadação recorde a um dia do encerramento de 2026"
+      },
+      {
+        "marca": "R$ 4,11 tri",
+        "data": "31/12/2026",
+        "nota": "Encerramento histórico de 2026: Impostômetro fecha o ano em R$ 4,115 trilhões pagos em tributos, consolidando novo recorde absoluto de arrecadação no Brasil"
       }
     ]
   },
   "destaques": [
     {
       "tag": "novo",
-      "data": "30/12/2026",
-      "titulo": "Sancionada a Lei nº 15.616/2026: regulação do streaming cria nova Condecine de até 3% sobre receita bruta",
-      "descricao": "O presidente Lula sancionou com vetos a Lei nº 15.616/2026, publicada no DOU de 30/12/2026, instituindo o marco regulatório de serviços de vídeo sob demanda (VoD) e plataformas audiovisuais. A nova lei cria modalidade da Condecine com alíquota progressiva de até 3% sobre a receita bruta anual (incluindo publicidade) para serviços com faturamento acima de R$ 96 milhões e de até 0,8% para plataformas de compartilhamento de vídeo superiores a R$ 350 milhões, gerando estimativa de R$ 300 milhões a R$ 600 milhões anuais para o Fundo Setorial do Audiovisual (FSA).",
-      "fonte_nome": "Diário Oficial da União / Planalto / MinC",
-      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm"
+      "data": "31/12/2026",
+      "titulo": "Decreto nº 13.226/2026: Governo retoma cobrança parcial de PIS/Cofins sobre gasolina em janeiro/2027",
+      "descricao": "Publicado no DOU de 31/12/2026 pelo presidente Lula e Ministério da Fazenda, o Decreto nº 13.226/2026 restabelece alíquotas parciais de PIS/Pasep (R$ 17,81/m³) e Cofins (R$ 82,21/m³) sobre a gasolina a partir de 1º de janeiro de 2027, totalizando R$ 100,02 por m³ (~R$ 0,10 por litro na refinaria). A medida reduz o benefício tributário concedido anteriormente visando reforço de caixa no início do ano (impacto de R$ 750 Mi a R$ 1 Bi), enquanto preserva a desoneração total do etanol hidratado e anidro até 31 de janeiro de 2027.",
+      "fonte_nome": "Diário Oficial da União / Planalto / Min. Fazenda",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
     },
     {
       "tag": "novo",
-      "data": "30/12/2026",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 29/2026 fixa alíquotas oficiais de CBS (10,5%) e IBS (0,10%) para 2027",
-      "descricao": "A Receita Federal e o Comitê Gestor do IBS publicaram no DOU de 30/12/2026 o Ato Conjunto RFB/CGIBS nº 29/2026, definindo formalmente as alíquotas oficiais aplicáveis no ano-calendário de 2027: alíquota de referência da CBS em 10,5% e do IBS agregado em 0,10% (0,05% estadual e 0,05% municipal). O ato disciplina ainda critérios de arredondamento e reduções de alíquotas em 60% e 100% para regimes diferenciados, estabelecendo a base tarifária para o início da transição da Reforma Tributária.",
-      "fonte_nome": "Diário Oficial da União / RFB / CGIBS",
-      "fonte_url": "https://www.legisweb.com.br/legislacao/?id=507155"
+      "data": "31/12/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 30 e Res. CGSN 200/2026: Prazos do IBS/CBS para março de 2027 e fim do regime de caixa",
+      "descricao": "Na edição final do DOU de 2026, a Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto nº 30/2026 adequando os prazos regulatórios ao acordo judicial homologado no STF que adiou a exigibilidade do IBS/CBS para 1º de março de 2027. Paralelamente, a Resolução CGSN nº 200/2026 suspendeu os novos cálculos do Simples Nacional até março, mas manteve expressamente para 1º de janeiro de 2027 a extinção da opção pelo regime de caixa, obrigando micro e pequenas empresas ao regime de competência contábil.",
+      "fonte_nome": "Diário Oficial da União / RFB / CGIBS / CGSN",
+      "fonte_url": "https://www.legisweb.com.br/noticia/?id=35483"
     },
     {
       "tag": "atualizado",
-      "data": "30/12/2026",
-      "titulo": "Impostômetro supera R$ 4,10 trilhões nesta quarta-feira; Gasto Brasil alcança R$ 5,55 tri",
-      "descricao": "Nesta quarta-feira (30/12), o Impostômetro da ACSP/IBPT registra a marca histórica de R$ 4,102 trilhões (exatos R$ 4.102.854.192.408,35) pagos em tributos federais, estaduais e municipais em 2026. A arrecadação no final de ano mantém ritmo acima de R$ 13 bilhões por dia, com São Paulo respondendo por 37,40% (R$ 1,534 trilhão). Paralelamente, o painel Gasto Brasil aponta despesas consolidadas acima de R$ 5,55 trilhões.",
+      "data": "31/12/2026",
+      "titulo": "Fechamento histórico: Impostômetro encerra 2026 superando R$ 4,11 trilhões; Gasto Brasil fecha em R$ 5,56 tri",
+      "descricao": "No último dia do ano fiscal (31/12), o Impostômetro da ACSP/IBPT consolida o fechamento de 2026 com o recorde absoluto de R$ 4,115 trilhões (R$ 4.115.420.318.590,12) pagos em tributos federais, estaduais e municipais, superando todas as projeções históricas do país. O estado de São Paulo respondeu por 37,39% (R$ 1,539 trilhão). Concomitantemente, o painel Gasto Brasil encerra o ano superando R$ 5,56 trilhões em despesas consolidadas dos poderes públicos.",
       "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
       "fonte_url": "https://impostometro.com.br/"
     }
   ],
   "medidas": [
     {
-      "id": "lei-15616-2026-condecine-streaming-vod",
+      "id": "decreto-13226-2026-reoneracao-parcial-gasolina",
       "tag": "novo",
+      "ano": 2026,
+      "data": "31/12/2026",
+      "medida": "Decreto nº 13.226/2026 — Reoneração Parcial do PIS/Cofins sobre a Gasolina",
+      "resumo": "Publicado no DOU de 31/12/2026 pelo presidente Lula e Ministério da Fazenda, o Decreto nº 13.226/2026 reduz o benefício fiscal e restabelece a cobrança de PIS/Pasep e Cofins sobre a gasolina a partir de 1º de janeiro de 2027. Fixa as alíquotas em R$ 17,81/m³ para PIS/Pasep e R$ 82,21/m³ para Cofins (total de R$ 100,02 por m³, o equivalente a ~R$ 0,10 por litro na refinaria), mantendo a desoneração total do etanol hidratado combustível e anidro até 31 de janeiro de 2027.",
+      "arrecadacao": "R$ 750 Mi a R$ 1 Bi/mês (estimativa de arrecadação adicional sobre gasolina na virada de ano)",
+      "estagio": "vigor",
+      "estagio_label": "Publicado no DOU (Efeitos 01/01/2027)",
+      "fonte_nome": "Diário Oficial da União / Planalto / Min. Fazenda",
+      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+    },
+    {
+      "id": "resolucao-cgsn-200-2026-transicao-simples-nacional",
+      "tag": "novo",
+      "ano": 2026,
+      "data": "30-31/12/2026",
+      "medida": "Resolução CGSN nº 200/2026 — Transição da Reforma Tributária e Fim do Regime de Caixa no Simples",
+      "resumo": "Aprovada pelo Comitê Gestor do Simples Nacional (CGSN) e publicada no DOU, a Resolução nº 200/2026 suspende temporariamente até 1º de março de 2027 a cobrança segregada de IBS e CBS e as novas regras de apuração da receita bruta (RBT12/FS12) para micro e pequenas empresas, acompanhando o acordo judicial no STF. Por outro lado, confirma para 1º de janeiro de 2027 a extinção definitiva da opção pelo regime de caixa no Simples Nacional decorrente da transição, impondo a obrigatoriedade do regime de competência contábil a milhões de optantes.",
+      "arrecadacao": "Adequação de regras do Simples Nacional / antecipação de tributação pelo regime de competência",
+      "estagio": "vigor",
+      "estagio_label": "Publicada no DOU (Efeitos 2027)",
+      "fonte_nome": "Comitê Gestor do Simples Nacional / Receita Federal / DOU",
+      "fonte_url": "https://www.legisweb.com.br/legislacao/?id=507149"
+    },
+    {
+      "id": "ato-conjunto-rfb-cgibs-30-2026-ajuste-prazos-reforma",
+      "tag": "novo",
+      "ano": 2026,
+      "data": "31/12/2026",
+      "medida": "Ato Conjunto RFB/CGIBS nº 30/2026 — Ajuste Geral de Prazos e Cronograma do IBS e da CBS para Março/2027",
+      "resumo": "A Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto nº 30/2026 no DOU de 31/12/2026, consolidando as alterações nas normas infralegais do IBS e da CBS para adequação ao adiamento homologado pelo STF para 1º de março de 2027. O ato estende os prazos de adaptação sem penalidades do Programa de Conformidade Cooperativa Fiscal (Confia/Sintonia), ajusta os procedimentos de homologação de saldos credores de PIS/Cofins e formaliza as diretrizes para emissão de documentos fiscais eletrônicos durante o bimestre de transição (janeiro e fevereiro de 2027).",
+      "arrecadacao": "Regulamentação infralegal e adequação de cronograma do IBS e da CBS",
+      "estagio": "vigor",
+      "estagio_label": "Publicado no DOU (Efeitos 2027)",
+      "fonte_nome": "Diário Oficial da União / RFB / CGIBS",
+      "fonte_url": "https://www.legisweb.com.br/noticia/?id=35483"
+    },
+    {
+      "id": "lei-15616-2026-condecine-streaming-vod",
+      "tag": "atualizado",
       "ano": 2026,
       "data": "30/12/2026",
       "medida": "Lei nº 15.616/2026 — Marco Legal do Streaming e Nova Condecine VoD (Vídeo sob Demanda)",
@@ -119,7 +163,7 @@
     },
     {
       "id": "ato-conjunto-rfb-cgibs-29-2026-aliquotas-2027",
-      "tag": "novo",
+      "tag": "atualizado",
       "ano": 2026,
       "data": "30/12/2026",
       "medida": "Ato Conjunto RFB/CGIBS nº 29/2026 — Fixação das Alíquotas Oficiais de CBS e IBS para 2027",
@@ -132,7 +176,7 @@
     },
     {
       "id": "solucao-consulta-cosit-232-2026-ii-radiodifusao",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "29/12/2026",
       "medida": "Solução de Consulta Cosit nº 232/2026 — Fim da Isenção do Imposto de Importação para Rádio e TV",
@@ -366,11 +410,11 @@
     },
     {
       "id": "pl6155-ir-lci-lca-fii",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
-      "data": "16-30/12/2026",
+      "data": "16-31/12/2026",
       "medida": "Lei 15.588/2026 (PL 6.155) — IR em LCIs, LCAs, CRIs, CRAs e FIIs",
-      "resumo": "5% de IRRF sobre rendimentos de novos papéis (LCI, LCA, CRI, CRA, LIG) emitidos a partir de 2027 e aplicações de FIIs/Fiagro (mantida isenção aos emitidos até 31/12/2026 e distribuídos a pessoas físicas). Sancionada na Lei 15.588/2026 em 16/12/2026, com encerramento das aplicações sob regime de isenção integral no último dia útil do ano fiscal (30/12/2026).",
+      "resumo": "5% de IRRF sobre rendimentos de novos papéis (LCI, LCA, CRI, CRA, LIG) emitidos a partir de 2027 e aplicações de FIIs/Fiagro (mantida isenção aos emitidos até 31/12/2026 e distribuídos a pessoas físicas). Sancionada na Lei 15.588/2026 em 16/12/2026, com encerramento formal do prazo para emissões sob regime de isenção integral nesta quinta-feira (31/12/2026).",
       "arrecadacao": "R$ 2,5 Bi (2027, CMO)",
       "estagio": "vigor",
       "estagio_label": "Sancionada (Lei 15.588)",
