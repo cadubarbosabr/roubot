@@ -5,11 +5,11 @@
     "natureza_dados": "100% dados públicos (imprensa econômica, Agência Senado, Agência Câmara, Planalto, Receita Federal e Tesouro Nacional).",
     "frequencia": "Atualização diária às 12:00 (horário de Brasília)"
   },
-  "ultima_atualizacao": "2027-01-01T12:00:00-03:00",
-  "ultima_atualizacao_label": "1º de janeiro de 2027, 12h00 (Brasília)",
+  "ultima_atualizacao": "2027-01-02T12:00:00-03:00",
+  "ultima_atualizacao_label": "2 de janeiro de 2027, 12h00 (Brasília)",
   "resumo": {
-    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Leis 15.588/2026 e 15.616/2026 sancionadas, Decreto 13.226/2026, Res. CGSN 200/2026, LC 242/2026, Atos RFB/CGIBS 27, 29 e 30/2026, IN RFB 2.356/2026, Sol. Cosit 232/2026, Vencimento Redata e Reajuste MEI 2027",
-    "total_ranking": "59 iniciativas mapeadas",
+    "total_poder360": "35+ medidas aprovadas (até nov/2026) + Leis 15.588/2026 e 15.616/2026, IN RFB 2.360/2026 (corte 20% benefícios), Decreto 13.226/2026, Res. CGSN 200/2026, LC 242/2026, Atos RFB/CGIBS 27–33/2026, Vencimento Redata e Reajuste MEI 2027",
+    "total_ranking": "62 iniciativas mapeadas",
     "carga_tributaria_pib": "32,40% do PIB (2025)",
     "carga_tributaria_fonte": "Tesouro Nacional (abr/2026)",
     "arrecadacao_2025": "R$ 2,886 trilhões",
@@ -19,16 +19,16 @@
     "fonte_nome": "Impostômetro (ACSP / IBPT)",
     "fonte_url": "https://impostometro.com.br/",
     "widget_url": "https://impostometro.com.br/widget/contador/",
-    "periodo": "01/01/2027 (em andamento) · Fechamento 2026: R$ 4,115 tri",
-    "total_brasil": "R$ 5,85 bilhões",
-    "total_brasil_exato": "R$ 5.854.120.890,45",
+    "periodo": "01/01/2027 a 02/01/2027 (em andamento) · Fechamento 2026: R$ 4,115 tri",
+    "total_brasil": "R$ 17,42 bilhões",
+    "total_brasil_exato": "R$ 17.428.650.114,80",
     "escopo": "Tributos federais, estaduais e municipais (impostos, taxas, contribuições, multas e juros).",
-    "sp_valor": "R$ 2,189 bilhões",
+    "sp_valor": "R$ 6,516 bilhões",
     "sp_participacao": "37,39% do Brasil",
     "irbes_posicao": "30º de 30 países",
     "irbes_detalhe": "Último lugar no Índice de Retorno de Bem-Estar à Sociedade (IBPT) — imposto demais e retorno de menos.",
-    "gasto_brasil": "R$ 7,92+ bilhões (2027) · R$ 5,56 tri (fechamento 2026)",
-    "gasto_brasil_detalhe": "O painel do Impostômetro da ACSP/IBPT abre o exercício fiscal de 2027 superando R$ 5,85 bilhões pagos pelos contribuintes já nas primeiras 12 horas do ano novo, após fechar 2026 com o recorde absoluto de R$ 4,115 trilhões (R$ 4.115.420.318.590,12) — ultrapassando a marca inédita de R$ 4 tri em 22 de dezembro. O estado de SP responde por 37,39% (R$ 2,189 bi em 2027 e R$ 1,539 tri em 2026). Concomitantemente, o painel Gasto Brasil registra mais de R$ 7,92 bilhões em despesas públicas no início de 2027 (após fechar 2026 em R$ 5,56 trilhões).",
+    "gasto_brasil": "R$ 23,65+ bilhões (2027) · R$ 5,56 tri (fechamento 2026)",
+    "gasto_brasil_detalhe": "O painel do Impostômetro da ACSP/IBPT avança nas primeiras 48 horas de 2027 superando a marca de R$ 17,42 bilhões pagos pelos contribuintes brasileiros aos governos federal, estaduais e municipais, após consolidar o encerramento oficial de 2026 com o recorde histórico absoluto de R$ 4,115 trilhões (R$ 4.115.420.318.590,12) — superando a marca inédita de R$ 4 tri em 22 de dezembro. O estado de São Paulo responde por 37,39% do total arrecadado (R$ 6,516 bi em 2027 e R$ 1,539 tri em 2026). Concomitantemente, o painel Gasto Brasil registra mais de R$ 23,65 bilhões em despesas públicas no início de 2027 (após fechar 2026 em R$ 5,56 trilhões).",
     "marcos_2026": [
       {
         "marca": "R$ 1 tri",
@@ -85,33 +85,72 @@
   "destaques": [
     {
       "tag": "novo",
-      "data": "01/01/2027",
-      "titulo": "Incentivos de R$ 5,2 bi do Redata expiram sem decreto regulamentador; Fazenda e MME divergem sobre gás",
-      "descricao": "Com o encerramento do prazo em 31/12/2026 e a não publicação do decreto regulamentador pela Presidência da República devido a divergências entre a Fazenda e Minas e Energia sobre a inclusão do gás natural, as isenções amplas de PIS/Cofins e IPI para data centers (Lei nº 15.504/2026) expiraram em 1º de janeiro de 2027. O esvaziamento do incentivo reonera investimentos na infraestrutura de IA e tecnologia, revertendo a renúncia prevista de R$ 5,2 bilhões (restando unicamente a suspensão de Imposto de Importação para bens sem similar nacional).",
-      "fonte_nome": "Poder360 / TV Sim Brasil / Brasscom",
-      "fonte_url": "https://www.poder360.com.br/poder-infra/incentivos-de-r-5-bi-a-data-centers-vencem-em-2027-e-devem-ficar-sem-uso/"
+      "data": "02/01/2027",
+      "titulo": "Receita Federal amplia corte linear de benefícios fiscais federais para 20% a partir de 2027 (IN RFB 2.360)",
+      "descricao": "Regulamentando as diretrizes da Lei Complementar nº 239/2026, a Receita Federal do Brasil (IN RFB nº 2.360/2026) elevou a redução linear dos benefícios tributários federais de 10% para 20% no IRPJ, Imposto de Importação, IPI e PIS/Cofins-Importação. A regra, com efeitos a partir de 1º de janeiro de 2027 (e 01/03/2027 para os tributos submetidos à noventena), converte isenções integrais e alíquota zero em tributação correspondente a um quinto (20%) da alíquota padrão e reduz incentivos e créditos presumidos a 80% do valor de face, com arrecadação estimada em até R$ 20 bilhões para a União.",
+      "fonte_nome": "Diário Oficial da União / Receita Federal / O Fluminense",
+      "fonte_url": "https://ofluminense.com.br/reducao-beneficios-fiscais-imposto-renda-janeiro-2027/"
     },
     {
       "tag": "novo",
-      "data": "01/01/2027",
-      "titulo": "Entram em vigor reoneração parcial da gasolina, IR de 5% em LCIs/LCAs e fim do regime de caixa no Simples",
-      "descricao": "Nesta sexta-feira (01/01/2027), passam a vigorar de forma prática três medidas do ajuste fiscal: o Decreto nº 13.226/2026 restabelece PIS/Cofins parcial sobre a gasolina (~R$ 0,10/litro na refinaria, com arrecadação estimada de até R$ 1 Bi/mês); a Lei nº 15.588/2026 passa a tributar em 5% de IR novas emissões de LCIs, LCAs, CRIs, CRAs, LIGs e FIIs/Fiagros (impacto de R$ 2,5 Bi pela CMO); e a Resolução CGSN nº 200/2026 extingue compulsoriamente a opção pelo regime de caixa no Simples Nacional, migrando milhões de optantes para o regime de competência.",
-      "fonte_nome": "Diário Oficial da União / Planalto / Min. Fazenda / CGSN",
-      "fonte_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+      "data": "01–02/01/2027",
+      "titulo": "Fisco padroniza CBS/IBS em remessas internacionais (Ato RFB/CGIBS 33) e prorroga CNPJ de pessoas físicas até março",
+      "descricao": "A Receita Federal e o Comitê Gestor do IBS editaram o Ato Conjunto RFB/CGIBS nº 33/2026, disciplinando a cobrança de CBS e IBS na importação por remessas postais internacionais e couriers com demonstrativo vinculado à DIR. Ao mesmo tempo, em cumprimento ao acordo homologado pelo STF (ADIs 8.053 e 8.071), a RFB e o CGIBS emitiram comunicado conjunto oficializando a extensão do prazo de regularização cadastral do CNPJ técnico para Pessoas Físicas com Atividade Econômica (produtores rurais e locadores de imóveis) até 28 de fevereiro de 2027.",
+      "fonte_nome": "Diário Oficial da União / CGIBS / Receita Federal",
+      "fonte_url": "https://www.cgibs.gov.br/atos-conjuntos"
     },
     {
       "tag": "atualizado",
-      "data": "01/01/2027",
-      "titulo": "Impostômetro abre 2027 acima de R$ 5,8 bilhões após consolidar recorde histórico de R$ 4,115 tri em 2026",
-      "descricao": "O painel do Impostômetro da ACSP/IBPT abriu o exercício fiscal de 2027 ultrapassando a marca de R$ 5,85 bilhões pagos em tributos nas primeiras 12 horas do dia, após consolidar o encerramento oficial de 2026 com o recorde absoluto de R$ 4.115.420.318.590,12 recolhidos aos cofres públicos federais, estaduais e municipais (SP respondeu por 37,39% ou R$ 1,539 tri). Ao mesmo tempo, o painel Gasto Brasil abre o ano superando R$ 7,92 bilhões em despesas públicas após fechar 2026 em R$ 5,56 trilhões.",
-      "fonte_nome": "Impostômetro (ACSP / IBPT) / Diário do Comércio",
+      "data": "02/01/2027",
+      "titulo": "Impostômetro supera R$ 17,4 bilhões em 48h de 2027; vigência plena de gasolina reonerada, IR em LCIs/LCAs e novo MEI",
+      "descricao": "Nas primeiras 48 horas de 2027, o Impostômetro da ACSP/IBPT contabiliza mais de R$ 17,42 bilhões em tributos recolhidos no país (SP com R$ 6,51 bi), enquanto o Gasto Brasil supera R$ 23,65 bilhões. O ritmo fiscal acelerado reflete a entrada em vigor simultânea da reoneração parcial da gasolina (~R$ 0,10/litro na refinaria de PIS/Cofins pelo Decreto nº 13.226/2026), da incidência de 5% de IR sobre novas LCIs, LCAs e FIIs (Lei 15.588/2026), do reajuste do DAS-MEI (novo salário mínimo de R$ 1.743) e da perda dos incentivos de R$ 5,2 bi do Redata por falta de decreto regulamentador.",
+      "fonte_nome": "Impostômetro (ACSP / IBPT) / Agência Brasil",
       "fonte_url": "https://impostometro.com.br/"
     }
   ],
   "medidas": [
     {
-      "id": "redata-vencimento-isencoes-decreto-impasse",
+      "id": "in-rfb-2360-2026-corte-20-beneficios-fiscais",
       "tag": "novo",
+      "ano": 2027,
+      "data": "31/12/2026–01/01/2027",
+      "medida": "IN RFB nº 2.360/2026 — Ampliação do Corte Linear de Benefícios Fiscais Federais para 20%",
+      "resumo": "Publicada no DOU de 31/12/2026 para produzir efeitos a partir de 1º de janeiro de 2027 (e 01/03/2027 para os tributos sujeitos à noventena), a Instrução Normativa RFB nº 2.360/2026 regulamenta a Lei Complementar nº 239/2026 e amplia a redução linear de benefícios tributários federais de 10% para 20%. A norma atinge IRPJ, Imposto de Importação (II), IPI e PIS/Cofins-Importação: isenções ou alíquotas zero passam a ser tributadas em um quinto (20%) da alíquota padrão, e alíquotas reduzidas e créditos presumidos são limitados a 80% do valor de face, revertendo dezenas de bilhões de reais em renúncias fiscais para reforçar a arrecadação da União.",
+      "arrecadacao": "R$ 15 Bi a R$ 20 Bi (estimativa de redução de desonerações tributárias da União)",
+      "estagio": "vigor",
+      "estagio_label": "Em vigor (01/01/2027)",
+      "fonte_nome": "Diário Oficial da União / Receita Federal",
+      "fonte_url": "https://ofluminense.com.br/reducao-beneficios-fiscais-imposto-renda-janeiro-2027/"
+    },
+    {
+      "id": "ato-conjunto-rfb-cgibs-33-2026-remessas-internacionais",
+      "tag": "novo",
+      "ano": 2027,
+      "data": "31/12/2026–01/01/2027",
+      "medida": "Ato Conjunto RFB/CGIBS nº 33/2026 — Padronização da Cobrança de IBS e CBS em Remessas Internacionais",
+      "resumo": "Publicado no DOU de 31/12/2026 pela Receita Federal e Comitê Gestor do IBS, disciplina o recolhimento de CBS e IBS nas importações por remessas postais internacionais e encomendas expressas (couriers) no Regime de Tributação Simplificada (RTS). A norma exige a emissão e entrega obrigatória de demonstrativo discriminado com vinculação direta à Declaração de Importação de Remessa (DIR) e comprovação de recolhimento pelos adquirentes e operadores logísticos no início da transição tributária de 2027.",
+      "arrecadacao": "Adequação operacional e fechamento de brechas no comércio exterior / e-commerce internacional",
+      "estagio": "vigor",
+      "estagio_label": "Publicado no DOU (Efeitos 2027)",
+      "fonte_nome": "Diário Oficial da União / RFB / CGIBS",
+      "fonte_url": "https://www.cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "comunicado-rfb-cgibs-cnpj-pessoas-fisicas-2027",
+      "tag": "atualizado",
+      "ano": 2027,
+      "data": "01/01/2027",
+      "medida": "Comunicado Conjunto RFB/CGIBS — Prorrogação do CNPJ Técnico para Pessoas Físicas para Março/2027",
+      "resumo": "Em cumprimento ao acordo homologado pelo STF nas ADIs 8.053 e 8.071 e ao Ato Conjunto nº 30/2026, a Receita Federal e o Comitê Gestor do IBS estenderam até 28 de fevereiro de 2027 o prazo de regularização cadastral gratuita no Cadastro Nacional da Pessoa Jurídica (CNPJ) de Pessoas Físicas com Atividade Econômica (PFAE). A exigência abrange produtores rurais, locadores de imóveis e profissionais autônomos que realizam operações sujeitas a IBS/CBS, mantendo o CPF original mas vinculando as operações ao novo cadastro fiscal a partir de 1º de março.",
+      "arrecadacao": "Cadastramento e identificação fiscal de contribuintes pessoas físicas para o IVA Dual",
+      "estagio": "vigor",
+      "estagio_label": "Em vigor (Prazo 28/02/2027)",
+      "fonte_nome": "Receita Federal / CGIBS / CNM",
+      "fonte_url": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-rfb-orienta-regularizacao-do-cnpj-de-pessoas-fisicas-ate-fevereiro-de-2027"
+    },
+    {
+      "id": "redata-vencimento-isencoes-decreto-impasse",
+      "tag": "atualizado",
       "ano": 2027,
       "data": "01/01/2027",
       "medida": "Esvaziamento do Redata — Fim das Isenções de PIS/Cofins e IPI para Data Centers por Falta de Decreto",
@@ -124,7 +163,7 @@
     },
     {
       "id": "reajuste-das-mei-salario-minimo-2027",
-      "tag": "novo",
+      "tag": "atualizado",
       "ano": 2027,
       "data": "01/01/2027",
       "medida": "Reajuste da Contribuição Previdenciária do DAS-MEI (Decreto nº 13.219/2026)",
@@ -137,7 +176,7 @@
     },
     {
       "id": "decreto-13226-2026-reoneracao-parcial-gasolina",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "31/12/2026–01/01/2027",
       "medida": "Decreto nº 13.226/2026 — Reoneração Parcial do PIS/Cofins sobre a Gasolina",
@@ -150,7 +189,7 @@
     },
     {
       "id": "resolucao-cgsn-200-2026-transicao-simples-nacional",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "30/12/2026–01/01/2027",
       "medida": "Resolução CGSN nº 200/2026 — Transição da Reforma Tributária e Fim do Regime de Caixa no Simples",
@@ -436,7 +475,7 @@
     },
     {
       "id": "pl6155-ir-lci-lca-fii",
-      "tag": "atualizado",
+      "tag": "",
       "ano": 2026,
       "data": "16/12/2026–01/01/2027",
       "medida": "Lei 15.588/2026 (PL 6.155) — IR em LCIs, LCAs, CRIs, CRAs e FIIs",
